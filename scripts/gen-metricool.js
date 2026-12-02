@@ -125,6 +125,29 @@ const snapshot = JSON.stringify(Object.keys(social.accounts).map(function (k) {
     acc.facebook[MES] = out;
   }
 
+  // ---------------- TikTok (métricas del mes; Metricool las guarda desde el 30 nov 2026) ----------------
+  const tt = evol(marca + '_tt_ev_' + MES + '.json');
+  if (tt && tt.sum.TKEV12 > 0) {
+    acc.tiktok = acc.tiktok || {};
+    acc.tiktok.contenido = acc.tiktok.contenido || {};
+    acc.tiktok.audiencia = acc.tiktok.audiencia || {};
+    const prevC = acc.tiktok.contenido[MES], prevA = acc.tiktok.audiencia[MES];
+    // si ese mes ya se cargó a mano desde TikTok Studio (más completo), no se pisa
+    if (!prevC || prevC.source === 'Metricool (conector)') {
+      const st = function (k) { return { total: Math.round(tt.sum[k] || 0), delta: null, deltaPct: null }; };
+      acc.tiktok.contenido[MES] = {
+        source: 'Metricool (conector)', updatedAt: new Date().toISOString().slice(0, 10), periodo: MES, ventana: tt.days + ' días con datos en el mes (Metricool)',
+        stats: { visualizacionesVideos: st('TKEV12'), visualizacionesPerfil: st('TKEV09'), meGusta: st('TKEV13'), comentarios: st('TKEV14'), compartidos: st('TKEV15') }
+      };
+    }
+    if (!prevA || prevA.source === 'Metricool (conector)') {
+      acc.tiktok.audiencia[MES] = {
+        source: 'Metricool (conector)', updatedAt: new Date().toISOString().slice(0, 10), periodo: MES,
+        seguidores: { total: tt.last.TKEV07, netos: Math.round(tt.sum.TKEV08 || 0), ventana: tt.days + ' días con datos en el mes', netosDeltaPct: null }
+      };
+    }
+  }
+
   // ---------------- TikTok (ranking de videos del mes) ----------------
   if (x.tiktokVideos && x.tiktokVideos.length) {
     acc.tiktok = acc.tiktok || {};

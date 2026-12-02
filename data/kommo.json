@@ -74,15 +74,11 @@
         2
       ],
       [
-        "dapta-intento-3",
-        2
-      ],
-      [
         "fb1678484074014672",
         2
       ],
       [
-        "dapta-intento-1",
+        "dapta-intento-2",
         2
       ],
       [
@@ -103,6 +99,14 @@
       ],
       [
         "AGENDADO VISITA TECNICA",
+        1
+      ],
+      [
+        "dapta-intento-3",
+        1
+      ],
+      [
+        "dapta-intento-4",
         1
       ]
     ],
@@ -126,14 +130,14 @@
         "<test lead: dummy data for ¿qué_te_inter": 1,
         "sistema_de_alarma": 4,
         "no_estoy_seguro,_quiero_asesoría": 3,
-        "sistema_de_cctv": 2,
-        "compra_de_equipos": 1
+        "compra_de_equipos": 1,
+        "sistema_de_cctv": 2
       }
     },
     "notas": {
       "tipos": {
         "ai_result": 1,
-        "common": 64
+        "common": 67
       },
       "leadsConNotas": 28,
       "leadsConTexto": 28,
@@ -158,7 +162,7 @@
       ]
     ],
     "contactosError": null,
-    "contactosLeidos": 1456,
+    "contactosLeidos": 1445,
     "fuentes": [
       [
         "fuente 75089",
@@ -179,10 +183,10 @@
     ],
     "fuentesError": null,
     "conversaciones": {
-      "total": 1692,
+      "total": 1695,
       "porOrigen": {
+        "instagram_business": 168,
         "facebook": 257,
-        "instagram_business": 165,
         "waba": 1053,
         "com.amocrm.amocrmwa": 217
       }
@@ -206,14 +210,14 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-01T00:53:23.005Z",
+  "generatedAt": "2026-12-02T10:00:01.494Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
   "descartados": {
-    "gestionHumana": 552,
+    "gestionHumana": 554,
     "internos": 2,
-    "sinPasarPorElBot": 516
+    "sinPasarPorElBot": 515
   },
   "pipelines": [
     "Embudo de ventas",
@@ -498,10 +502,10 @@
           ],
           "byOrigin": [
             {
-              "total": 4,
+              "total": 6,
               "won": 0,
               "lost": 0,
-              "open": 4,
+              "open": 6,
               "sales": 0,
               "name": "dapta-encolado"
             },
@@ -512,14 +516,6 @@
               "open": 4,
               "sales": 0,
               "name": "dapta-llamada-inmediata"
-            },
-            {
-              "total": 2,
-              "won": 0,
-              "lost": 0,
-              "open": 2,
-              "sales": 0,
-              "name": "dapta-intento-1"
             },
             {
               "total": 1,
@@ -556,7 +552,14 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 4,
+              "count": 3,
+              "stale": 0
+            },
+            {
+              "name": "Contactado sin respuesta",
+              "pipeline": "Agente Dapta",
+              "sort": 40,
+              "count": 1,
               "stale": 0
             },
             {
@@ -598,7 +601,14 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 4,
+            "count": 3,
+            "stale": 0
+          },
+          {
+            "name": "Contactado sin respuesta",
+            "pipeline": "Agente Dapta",
+            "sort": 40,
+            "count": 1,
             "stale": 0
           },
           {
@@ -949,10 +959,10 @@
           ],
           "byOrigin": [
             {
-              "total": 4,
+              "total": 6,
               "won": 0,
               "lost": 0,
-              "open": 4,
+              "open": 6,
               "sales": 0,
               "name": "dapta-encolado"
             },
@@ -963,14 +973,6 @@
               "open": 4,
               "sales": 0,
               "name": "dapta-llamada-inmediata"
-            },
-            {
-              "total": 2,
-              "won": 0,
-              "lost": 0,
-              "open": 2,
-              "sales": 0,
-              "name": "dapta-intento-1"
             },
             {
               "total": 1,
@@ -994,7 +996,14 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 4,
+              "count": 3,
+              "stale": 0
+            },
+            {
+              "name": "Contactado sin respuesta",
+              "pipeline": "Agente Dapta",
+              "sort": 40,
+              "count": 1,
               "stale": 0
             },
             {
@@ -1036,7 +1045,14 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 4,
+            "count": 3,
+            "stale": 0
+          },
+          {
+            "name": "Contactado sin respuesta",
+            "pipeline": "Agente Dapta",
+            "sort": 40,
+            "count": 1,
             "stale": 0
           },
           {

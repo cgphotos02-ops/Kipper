@@ -2025,9 +2025,10 @@
 
     if (topCard) topCard.style.display = hasTop ? '' : 'none';
     if (topEl && hasTop) {
-      var active = TT_TOP_TABS.filter(function (t) { return t.k === ttTopActiveTab; })[0] || TT_TOP_TABS[0];
-      var tabsHtml = '<div class="filter-row" id="posts-tiktok-top-tabs">' + TT_TOP_TABS.map(function (t) {
-        return '<div class="tab' + (t.k === ttTopActiveTab ? ' active' : '') + '" data-tttab="' + t.k + '">' + t.icon + ' ' + t.label + '</div>';
+      var tabsOk = TT_TOP_TABS.filter(function (t) { return top[t.field] && top[t.field].length; });   // solo pestañas con datos
+      var active = tabsOk.filter(function (t) { return t.k === ttTopActiveTab; })[0] || tabsOk[0] || TT_TOP_TABS[0];
+      var tabsHtml = '<div class="filter-row" id="posts-tiktok-top-tabs">' + tabsOk.map(function (t) {
+        return '<div class="tab' + (t.k === active.k ? ' active' : '') + '" data-tttab="' + t.k + '">' + t.icon + ' ' + t.label + '</div>';
       }).join('') + '</div>';
       var upd = top.updatedAt ? new Date(top.updatedAt).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
       topEl.innerHTML = tabsHtml + ttTopPostsCards(top[active.field], active) +
@@ -2266,7 +2267,7 @@
     cardShow('posts-organic-ideas', !!(ig.topPosts && ig.topPosts.length));
 
     // ---- MI AUDIENCIA ----
-    setText('audiencia-period', 'Metricool · ' + (SOCIAL.period || '') + ' · IG @' + (ig.username || ''));
+    setText('audiencia-period', 'Metricool · ' + monthLabel(selectedMonth) + ' · IG @' + (ig.username || ''));
     if (el('audiencia-marzo-kpis')) el('audiencia-marzo-kpis').innerHTML =
       '<div class="pauta-pillrow" style="justify-content:flex-start">' +
       pautaStatPill('Seguidores', ig.followers != null ? fmtNumCO(ig.followers) : '—', 'accent') +

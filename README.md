@@ -54,6 +54,9 @@ repo y la despliega. El propio workflow activa Pages la primera vez (`enablement
 
 ## Actualizar Inicio / Posts / Mi audiencia / Competencia (Metricool)
 
+**Desde noviembre 2026 con el conector de Metricool:** Claude trae los datos con el conector (marcas Proviser 2646618 y Nass 6841100), los guarda en `data/metricool-raw/` y corre `node scripts/gen-metricool.js AAAA-MM`, que solo agrega ese mes a `data/social.json`. TikTok se conectó en Metricool el 30 de noviembre: desde diciembre trae también sus métricas del mes. El método anterior (capturas o PDF) queda como respaldo:
+
+
 El plan de Metricool (Starter) no tiene API, así que estos datos se cargan a mano:
 
 1. En Metricool → **Analítica**, exporta el informe **PDF** de cada cuenta: Instagram Proviser, Instagram Nass, Facebook Proviser, Facebook Nass (rango de fechas del mes).

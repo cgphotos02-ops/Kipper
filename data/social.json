@@ -565,6 +565,242 @@
               "engagement": null
             }
           ]
+        },
+        "2026-11": {
+          "username": "proviserseguridad",
+          "followers": 4783,
+          "following": 570,
+          "followersDelta": 244,
+          "acquired": 305,
+          "lost": 59,
+          "engagement": 0.85,
+          "engagementNote": "estimado con los posts y reels del período (529 interacciones ÷ 13 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 44052,
+          "avgDailyReach": 627,
+          "engagedAccounts": 576,
+          "postsInPeriod": 23,
+          "bestTime": null,
+          "source": "Metricool (conector)",
+          "content": {
+            "posts": {
+              "count": 8,
+              "engagement": 28.41,
+              "interactions": 297,
+              "avgReach": 1307,
+              "views": 24332,
+              "likes": 287,
+              "saves": 4,
+              "shares": 4
+            },
+            "reels": {
+              "count": 5,
+              "engagement": 54.03,
+              "interactions": 232,
+              "avgReach": 859,
+              "views": 6584,
+              "likes": 201,
+              "comments": 10,
+              "saves": 3,
+              "shares": 18
+            },
+            "stories": {
+              "count": 10,
+              "impressions": 1906,
+              "avgReach": 187.1
+            }
+          },
+          "topPosts": [
+            {
+              "date": "2026-11-02",
+              "kind": "Carrusel",
+              "reach": 8567,
+              "views": 20167,
+              "likes": 158,
+              "comments": 0,
+              "saves": 2,
+              "shares": 2,
+              "caption": "Día de carrera en @elgiroderigo, y qué día. 🚴‍♂️🔥",
+              "url": null
+            },
+            {
+              "date": "2026-11-03",
+              "kind": "Reel",
+              "reach": 2648,
+              "views": 3599,
+              "likes": 44,
+              "comments": 0,
+              "saves": 0,
+              "shares": 2,
+              "caption": "La meta era de ellos. Nuestra misión estuvo en cada momento que hizo posible llegar has…",
+              "url": null
+            },
+            {
+              "date": "2026-11-28",
+              "kind": "Reel",
+              "reach": 632,
+              "views": 1028,
+              "likes": 64,
+              "comments": 6,
+              "saves": 1,
+              "shares": 14,
+              "caption": "35 años no se cuentan solo en tiempo. Se cuentan en evolución, experiencia y decisiones…",
+              "url": null
+            },
+            {
+              "date": "2026-11-12",
+              "kind": "Imagen",
+              "reach": 378,
+              "views": 663,
+              "likes": 19,
+              "comments": 1,
+              "saves": 1,
+              "shares": 0,
+              "caption": "📞 Tu seguridad está llamando.",
+              "url": null
+            },
+            {
+              "date": "2026-11-24",
+              "kind": "Carrusel",
+              "reach": 365,
+              "views": 887,
+              "likes": 21,
+              "comments": 1,
+              "saves": 0,
+              "shares": 1,
+              "caption": "Este mes, en el marco del Día del Guarda, celebramos a quienes hacen de la seguridad un…",
+              "url": null
+            }
+          ],
+          "hashtags": [],
+          "competitors": [
+            {
+              "name": "Grupo Atlas Seguridad",
+              "handle": "@grupoatlasseguridad",
+              "followers": 10982,
+              "posts": 3,
+              "reels": 2,
+              "avgLikes": 16,
+              "avgComments": 0,
+              "engagement": 0.15
+            },
+            {
+              "name": "Alarmas Telesentinel",
+              "handle": "@telesentinel_colombia",
+              "followers": 10469,
+              "posts": 7,
+              "reels": 4,
+              "avgLikes": 25.73,
+              "avgComments": 0.73,
+              "engagement": 0.25
+            },
+            {
+              "name": "Oszford Seguridad Privada Cali",
+              "handle": "@seguridadprivadaoszford",
+              "followers": 6342,
+              "posts": 1,
+              "reels": 11,
+              "avgLikes": 49.92,
+              "avgComments": 45.92,
+              "engagement": 1.51
+            },
+            {
+              "name": "Seguridad Omega",
+              "handle": "@seguridadomegaco",
+              "followers": 3067,
+              "posts": null,
+              "reels": 1,
+              "avgLikes": 212,
+              "avgComments": 15,
+              "engagement": 7.4
+            },
+            {
+              "name": "Sotech Seguridad y Tecnología",
+              "handle": "@sotechdecolombia",
+              "followers": 342,
+              "posts": null,
+              "reels": null,
+              "avgLikes": null,
+              "avgComments": null,
+              "engagement": null
+            }
+          ],
+          "cities": [
+            [
+              "Santiago de Cali",
+              28.41
+            ],
+            [
+              "Bogotá",
+              17.41
+            ],
+            [
+              "Medellín",
+              4.28
+            ],
+            [
+              "Palmira",
+              2.92
+            ],
+            [
+              "Jamundí",
+              2.89
+            ]
+          ],
+          "countries": [
+            "Colombia",
+            "España",
+            "Venezuela",
+            "Estados Unidos",
+            "Argentina",
+            "México",
+            "Chile"
+          ],
+          "audience": {
+            "gender": [
+              [
+                "Hombres",
+                52.52
+              ],
+              [
+                "Mujeres",
+                34.5
+              ],
+              [
+                "Sin especificar",
+                12.98
+              ]
+            ],
+            "age": [
+              [
+                "13-17",
+                0.13
+              ],
+              [
+                "18-24",
+                5.51
+              ],
+              [
+                "25-34",
+                36.16
+              ],
+              [
+                "35-44",
+                34.58
+              ],
+              [
+                "45-54",
+                17.02
+              ],
+              [
+                "55-64",
+                5.09
+              ],
+              [
+                "65+",
+                1.51
+              ]
+            ]
+          }
         }
       },
       "facebook": {
@@ -701,6 +937,59 @@
               "count": 4
             }
           }
+        },
+        "2026-11": {
+          "followers": 15457,
+          "followersDelta": -28,
+          "acquired": 36,
+          "lost": 25,
+          "views": 66903,
+          "pageVisits": 1079,
+          "postsInPeriod": 23,
+          "source": "Metricool (conector)",
+          "content": {
+            "posts": {
+              "count": 8,
+              "engagement": 119.8,
+              "interactions": 913,
+              "avgReach": 953,
+              "views": 12740,
+              "reactions": 109,
+              "shares": 7,
+              "clicks": 789
+            },
+            "reels": {
+              "count": 5,
+              "interactions": 102,
+              "videoViews": 3338,
+              "likes": 93
+            },
+            "stories": {
+              "count": 10
+            }
+          },
+          "cities": [
+            [
+              "Cali",
+              33.22
+            ],
+            [
+              "Bogotá",
+              10.99
+            ],
+            [
+              "Medellín",
+              2.2
+            ],
+            [
+              "Jamundí",
+              2.01
+            ],
+            [
+              "Cartagena de Indias",
+              1.97
+            ]
+          ]
         }
       },
       "tiktok": {
@@ -1885,6 +2174,212 @@
               "engagement": null
             }
           ]
+        },
+        "2026-11": {
+          "username": "nasstecnologia",
+          "followers": 1816,
+          "following": 2858,
+          "followersDelta": 74,
+          "acquired": 95,
+          "lost": 21,
+          "engagement": 1.41,
+          "engagementNote": "estimado con los posts y reels del período (333 interacciones ÷ 13 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 14465,
+          "avgDailyReach": 274,
+          "engagedAccounts": 310,
+          "postsInPeriod": 31,
+          "bestTime": null,
+          "source": "Metricool (conector)",
+          "content": {
+            "posts": {
+              "count": 3,
+              "engagement": 69.27,
+              "interactions": 78,
+              "avgReach": 375,
+              "views": 2244,
+              "likes": 68,
+              "saves": 2,
+              "shares": 7
+            },
+            "reels": {
+              "count": 10,
+              "engagement": 90.14,
+              "interactions": 255,
+              "avgReach": 283,
+              "views": 4255,
+              "likes": 205,
+              "comments": 6,
+              "saves": 4,
+              "shares": 40
+            },
+            "stories": {
+              "count": 18,
+              "impressions": 1360,
+              "avgReach": 71.67
+            }
+          },
+          "topPosts": [
+            {
+              "date": "2026-11-16",
+              "kind": "Reel",
+              "reach": 736,
+              "views": 1223,
+              "likes": 49,
+              "comments": 4,
+              "saves": 2,
+              "shares": 26,
+              "caption": "En una emergencia, simplificar la reacción puede marcar la diferencia.",
+              "url": null
+            },
+            {
+              "date": "2026-11-26",
+              "kind": "Imagen",
+              "reach": 672,
+              "views": 1108,
+              "likes": 28,
+              "comments": 1,
+              "saves": 1,
+              "shares": 3,
+              "caption": "¡Este reconocimiento también es de quienes confían en NASS! 💚",
+              "url": null
+            },
+            {
+              "date": "2026-11-03",
+              "kind": "Reel",
+              "reach": 451,
+              "views": 624,
+              "likes": 31,
+              "comments": 0,
+              "saves": 0,
+              "shares": 2,
+              "caption": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio? Esa es la prime…",
+              "url": null
+            },
+            {
+              "date": "2026-11-04",
+              "kind": "Reel",
+              "reach": 284,
+              "views": 374,
+              "likes": 20,
+              "comments": 0,
+              "saves": 0,
+              "shares": 2,
+              "caption": "Más equipos no siempre significan mejor seguridad.",
+              "url": null
+            },
+            {
+              "date": "2026-11-09",
+              "kind": "Reel",
+              "reach": 262,
+              "views": 356,
+              "likes": 20,
+              "comments": 0,
+              "saves": 0,
+              "shares": 3,
+              "caption": "Irte de viaje no debería convertir tu celular en una central de vigilancia.",
+              "url": null
+            }
+          ],
+          "hashtags": [],
+          "competitors": [
+            {
+              "name": "SYTEC",
+              "handle": "@sytec_",
+              "followers": 2226,
+              "posts": 1,
+              "reels": 1,
+              "avgLikes": 14.5,
+              "avgComments": 0.5,
+              "engagement": 0.67
+            },
+            {
+              "name": "TANGO Colombia",
+              "handle": "@tango_colombia",
+              "followers": 564,
+              "posts": null,
+              "reels": null,
+              "avgLikes": null,
+              "avgComments": null,
+              "engagement": null
+            }
+          ],
+          "cities": [
+            [
+              "Santiago de Cali",
+              35.33
+            ],
+            [
+              "Bogotá",
+              8.86
+            ],
+            [
+              "Medellín",
+              3.42
+            ],
+            [
+              "Jamundí",
+              3.08
+            ],
+            [
+              "Palmira",
+              2.19
+            ]
+          ],
+          "countries": [
+            "Colombia",
+            "Argentina",
+            "Brasil",
+            "Venezuela",
+            "España",
+            "Estados Unidos",
+            "México"
+          ],
+          "audience": {
+            "gender": [
+              [
+                "Hombres",
+                49.36
+              ],
+              [
+                "Mujeres",
+                32.29
+              ],
+              [
+                "Sin especificar",
+                18.35
+              ]
+            ],
+            "age": [
+              [
+                "13-17",
+                0.22
+              ],
+              [
+                "18-24",
+                3.58
+              ],
+              [
+                "25-34",
+                24.4
+              ],
+              [
+                "35-44",
+                33.41
+              ],
+              [
+                "45-54",
+                23.34
+              ],
+              [
+                "55-64",
+                9.96
+              ],
+              [
+                "65+",
+                5.09
+              ]
+            ]
+          }
         }
       },
       "facebook": {
@@ -2037,6 +2532,59 @@
               "likes": 1
             }
           }
+        },
+        "2026-11": {
+          "followers": 3582,
+          "followersDelta": -10,
+          "acquired": 3,
+          "lost": 3,
+          "views": 11062,
+          "pageVisits": 74,
+          "postsInPeriod": 31,
+          "source": "Metricool (conector)",
+          "content": {
+            "posts": {
+              "count": 3,
+              "engagement": 196.43,
+              "interactions": 11,
+              "avgReach": 19,
+              "views": 114,
+              "reactions": 2,
+              "shares": 1,
+              "clicks": 8
+            },
+            "reels": {
+              "count": 10,
+              "interactions": 8,
+              "videoViews": 1128,
+              "likes": 8
+            },
+            "stories": {
+              "count": 18
+            }
+          },
+          "cities": [
+            [
+              "Cali",
+              59.05
+            ],
+            [
+              "Bogotá",
+              3.02
+            ],
+            [
+              "Jamundí",
+              2.12
+            ],
+            [
+              "Candelaria",
+              1.31
+            ],
+            [
+              "Yumbo",
+              1.2
+            ]
+          ]
         }
       },
       "tiktok": {
@@ -2281,6 +2829,86 @@
                 "valor": 1,
                 "totalViews": 1100,
                 "fechaRelativa": "hace 3 sem"
+              }
+            ]
+          },
+          "2026-11": {
+            "updatedAt": "2026-12-02",
+            "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
+            "porVisualizaciones": [
+              {
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios.",
+                "valor": 10483,
+                "totalViews": 10483,
+                "fechaRelativa": "2026-11-18"
+              },
+              {
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo.",
+                "valor": 7808,
+                "totalViews": 7808,
+                "fechaRelativa": "2026-11-06"
+              },
+              {
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia.",
+                "valor": 6061,
+                "totalViews": 6061,
+                "fechaRelativa": "2026-11-16"
+              },
+              {
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigila…",
+                "valor": 3597,
+                "totalViews": 3597,
+                "fechaRelativa": "2026-11-09"
+              },
+              {
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio…",
+                "valor": 2807,
+                "totalViews": 2807,
+                "fechaRelativa": "2026-11-03"
+              },
+              {
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información par…",
+                "valor": 2106,
+                "totalViews": 2106,
+                "fechaRelativa": "2026-11-13"
+              }
+            ],
+            "porMeGusta": [
+              {
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia.",
+                "valor": 1517,
+                "totalViews": 6061,
+                "fechaRelativa": "2026-11-16"
+              },
+              {
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo.",
+                "valor": 1475,
+                "totalViews": 7808,
+                "fechaRelativa": "2026-11-06"
+              },
+              {
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios.",
+                "valor": 1314,
+                "totalViews": 10483,
+                "fechaRelativa": "2026-11-18"
+              },
+              {
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio…",
+                "valor": 861,
+                "totalViews": 2807,
+                "fechaRelativa": "2026-11-03"
+              },
+              {
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigila…",
+                "valor": 622,
+                "totalViews": 3597,
+                "fechaRelativa": "2026-11-09"
+              },
+              {
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información par…",
+                "valor": 397,
+                "totalViews": 2106,
+                "fechaRelativa": "2026-11-13"
               }
             ]
           }

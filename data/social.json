@@ -1345,6 +1345,61 @@
                 0
               ]
             ]
+          },
+          "2026-11": {
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "periodo": "Noviembre 2026",
+            "ventana": "1 – 30 de noviembre",
+            "stats": {
+              "visualizacionesVideos": {
+                "total": 25800,
+                "delta": -12400,
+                "deltaPct": -32.4
+              },
+              "visualizacionesPerfil": {
+                "total": 205,
+                "delta": -322,
+                "deltaPct": -61.1
+              },
+              "meGusta": {
+                "total": 3500,
+                "delta": 1200,
+                "deltaPct": 52.3
+              },
+              "comentarios": {
+                "total": 15,
+                "delta": -17,
+                "deltaPct": -53.1
+              },
+              "compartidos": {
+                "total": 26,
+                "delta": 1,
+                "deltaPct": 4
+              }
+            },
+            "fuenteTrafico": [
+              [
+                "Para ti",
+                87.5
+              ],
+              [
+                "Buscar",
+                10.5
+              ],
+              [
+                "Perfil personal",
+                1.4
+              ],
+              [
+                "Siguiendo",
+                0.6
+              ],
+              [
+                "Sonido",
+                0
+              ]
+            ]
           }
         },
         "topPosts": {
@@ -1587,6 +1642,163 @@
                 "fechaRelativa": "hace 1 mes"
               }
             ]
+          },
+          "2026-11": {
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "ventana": "Últimos 28 días (al 2 de diciembre)",
+            "porVisualizaciones": [
+              {
+                "titulo": "Este mes celebramos a quienes todos los días hacen de la seguridad una labor de compromiso, disciplin...",
+                "valor": 6400,
+                "totalViews": 6400,
+                "fechaRelativa": "hace 1 sem"
+              },
+              {
+                "titulo": "La meta era de ellos. Nuestra misión estuvo en cada momento que hizo posible llegar hasta ella. 🚴",
+                "valor": 4500,
+                "totalViews": 4500,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "La seguridad no debería empezar por el precio, sino por entender qué necesita realmente tu operación....",
+                "valor": 2800,
+                "totalViews": 19000,
+                "fechaRelativa": "hace 2 meses"
+              },
+              {
+                "titulo": "Confianza y seguridad, el pilar de nuestro servicio en Proviser 🔒 En Proviser, sabemos que lo más...",
+                "valor": 1200,
+                "totalViews": 100000,
+                "fechaRelativa": "3 feb 2025"
+              },
+              {
+                "titulo": "🚘 Máxima protección, máxima tranquilidad. En PROVISER, ofrecemos un servicio de escolta...",
+                "valor": 716,
+                "totalViews": 28000,
+                "fechaRelativa": "15 oct 2024"
+              },
+              {
+                "titulo": "💛 En Proviser no solo cuidamos lo que más amas, sino que también te acompañamos en tus mejores...",
+                "valor": 245,
+                "totalViews": 4200,
+                "fechaRelativa": "1 oct 2024"
+              }
+            ],
+            "porNuevosEspectadores": [
+              {
+                "titulo": "Este mes celebramos a quienes todos los días hacen de la seguridad una labor de compromiso, disciplin...",
+                "valor": 6000,
+                "totalViews": 6400,
+                "fechaRelativa": "hace 1 sem"
+              },
+              {
+                "titulo": "La meta era de ellos. Nuestra misión estuvo en cada momento que hizo posible llegar hasta ella. 🚴",
+                "valor": 2700,
+                "totalViews": 4500,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "La seguridad no debería empezar por el precio, sino por entender qué necesita realmente tu operación....",
+                "valor": 2500,
+                "totalViews": 19000,
+                "fechaRelativa": "hace 2 meses"
+              },
+              {
+                "titulo": "Confianza y seguridad, el pilar de nuestro servicio en Proviser 🔒 En Proviser, sabemos que lo más...",
+                "valor": 818,
+                "totalViews": 100000,
+                "fechaRelativa": "3 feb 2025"
+              },
+              {
+                "titulo": "🚘 Máxima protección, máxima tranquilidad. En PROVISER, ofrecemos un servicio de escolta...",
+                "valor": 541,
+                "totalViews": 28000,
+                "fechaRelativa": "15 oct 2024"
+              },
+              {
+                "titulo": "💛 En Proviser no solo cuidamos lo que más amas, sino que también te acompañamos en tus mejores...",
+                "valor": 144,
+                "totalViews": 4200,
+                "fechaRelativa": "1 oct 2024"
+              }
+            ],
+            "porMeGusta": [
+              {
+                "titulo": "Este mes celebramos a quienes todos los días hacen de la seguridad una labor de compromiso, disciplin...",
+                "valor": 1400,
+                "totalViews": 6400,
+                "fechaRelativa": "hace 1 sem"
+              },
+              {
+                "titulo": "La meta era de ellos. Nuestra misión estuvo en cada momento que hizo posible llegar hasta ella. 🚴",
+                "valor": 1100,
+                "totalViews": 4500,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "La seguridad no debería empezar por el precio, sino por entender qué necesita realmente tu operación....",
+                "valor": 69,
+                "totalViews": 19000,
+                "fechaRelativa": "hace 2 meses"
+              },
+              {
+                "titulo": "🚘 Máxima protección, máxima tranquilidad. En PROVISER, ofrecemos un servicio de escolta...",
+                "valor": 6,
+                "totalViews": 28000,
+                "fechaRelativa": "15 oct 2024"
+              },
+              {
+                "titulo": "Ya Jovita lo dijo, estamos en la casa para brindar la mejor seguridad al evento 🐯💪 Estamos en la cen...",
+                "valor": 5,
+                "totalViews": 504,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "Primer vistazo a la maleta del Giro de Rigo. 👀 Aquí, en la feria comercial, Majo la abrió y les mostramos...",
+                "valor": 3,
+                "totalViews": 4300,
+                "fechaRelativa": "hace 1 mes"
+              }
+            ],
+            "porNuevosSeguidores": [
+              {
+                "titulo": "Este mes celebramos a quienes todos los días hacen de la seguridad una labor de compromiso, disciplin...",
+                "valor": 43,
+                "totalViews": 6400,
+                "fechaRelativa": "hace 1 sem"
+              },
+              {
+                "titulo": "La meta era de ellos. Nuestra misión estuvo en cada momento que hizo posible llegar hasta ella. 🚴",
+                "valor": 38,
+                "totalViews": 4500,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "La seguridad no debería empezar por el precio, sino por entender qué necesita realmente tu operación....",
+                "valor": 25,
+                "totalViews": 19000,
+                "fechaRelativa": "hace 2 meses"
+              },
+              {
+                "titulo": "Confianza y seguridad, el pilar de nuestro servicio en Proviser 🔒 En Proviser, sabemos que lo más...",
+                "valor": 7,
+                "totalViews": 100000,
+                "fechaRelativa": "3 feb 2025"
+              },
+              {
+                "titulo": "🚘 Máxima protección, máxima tranquilidad. En PROVISER, ofrecemos un servicio de escolta...",
+                "valor": 6,
+                "totalViews": 28000,
+                "fechaRelativa": "15 oct 2024"
+              },
+              {
+                "titulo": "🎯 ¿Buscas una oportunidad en seguridad privada? En PROVISER estamos buscando guardas...",
+                "valor": 2,
+                "totalViews": 221000,
+                "fechaRelativa": "28 ago 2025"
+              }
+            ]
           }
         },
         "audiencia": {
@@ -1772,6 +1984,143 @@
               "dia": "3 de noviembre",
               "hora": "18:00",
               "nota": "Durante los últimos 7 días, la mayoría de tus seguidores estuvieron activos el 3 de noviembre a las 6pm.",
+              "ventana": "Últimos 7 días"
+            }
+          },
+          "2026-11": {
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "periodo": "Noviembre 2026",
+            "espectadores": {
+              "total": 16800,
+              "nuevos": 13900,
+              "ventana": "Últimos 28 días (5 nov – 2 dic)",
+              "nota": "Dos picos: el 5 de noviembre (cierre del Giro de Rigo) y el 27 de noviembre (video del Día del Guarda). Entre picos la audiencia se mantiene baja.",
+              "nuevosDeltaPct": -8.59,
+              "totalDeltaPct": -31.15
+            },
+            "seguidores": {
+              "total": 5200,
+              "netos": 19,
+              "ventana": "Últimos 28 días (al 1 de diciembre)",
+              "netosDeltaPct": -83.5
+            },
+            "sexo": [
+              [
+                "Hombres",
+                69
+              ],
+              [
+                "Mujeres",
+                31
+              ],
+              [
+                "Otro",
+                0
+              ]
+            ],
+            "edad": [
+              [
+                "18-24",
+                10.3
+              ],
+              [
+                "25-34",
+                42.7
+              ],
+              [
+                "35-44",
+                31.4
+              ],
+              [
+                "45-54",
+                12.3
+              ],
+              [
+                "55+",
+                3.3
+              ]
+            ],
+            "sexoEdadDe": "seguidores",
+            "seguidoresPerfil": {
+              "sexo": [
+                [
+                  "Hombres",
+                  69
+                ],
+                [
+                  "Mujeres",
+                  31
+                ],
+                [
+                  "Otro",
+                  0
+                ]
+              ],
+              "edad": [
+                [
+                  "18-24",
+                  10.3
+                ],
+                [
+                  "25-34",
+                  42.7
+                ],
+                [
+                  "35-44",
+                  31.4
+                ],
+                [
+                  "45-54",
+                  12.3
+                ],
+                [
+                  "55+",
+                  3.3
+                ]
+              ],
+              "ubicaciones": [
+                [
+                  "Colombia",
+                  67
+                ],
+                [
+                  "Ecuador",
+                  5
+                ],
+                [
+                  "México",
+                  1.9
+                ],
+                [
+                  "Perú",
+                  1.7
+                ],
+                [
+                  "Venezuela",
+                  1.6
+                ],
+                [
+                  "Argentina",
+                  1.2
+                ],
+                [
+                  "Otros",
+                  19
+                ]
+              ]
+            },
+            "actividadEspectadores": {
+              "dia": "30 de noviembre",
+              "horaDesde": "13:00",
+              "horaHasta": "14:00",
+              "nota": "En los últimos 7 días, tus espectadores estuvieron más activos el 30 nov entre la 1pm y las 2pm.",
+              "ventana": "Últimos 7 días"
+            },
+            "actividadSeguidores": {
+              "dia": "1 de diciembre",
+              "hora": "13:00",
+              "nota": "Durante los últimos 7 días, la mayoría de tus seguidores estuvieron activos el 1 de diciembre a la 1pm.",
               "ventana": "Últimos 7 días"
             }
           }

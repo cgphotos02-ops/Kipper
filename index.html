@@ -2049,7 +2049,7 @@
   }
 
   // -------- Mi audiencia → TikTok --------
-  function fmtPctSigned(n) { return (n == null || !isFinite(n)) ? '—' : '+' + (Math.round(n * 10) / 10).toLocaleString('es-CO') + '%'; }
+  function fmtPctSigned(n) { return (n == null || !isFinite(n)) ? '—' : (n < 0 ? '' : '+') + (Math.round(n * 10) / 10).toLocaleString('es-CO') + '%'; }
   function renderTikTokAudiencia(tt) {
     var aud = (tt && tt.audiencia) ? (tt.audiencia[selectedMonth] || null) : null;
     var resumenEl = el('audiencia-tiktok-resumen'), genderEl = el('audiencia-tiktok-gender'),

@@ -149,13 +149,14 @@ const snapshot = JSON.stringify(Object.keys(social.accounts).map(function (k) {
   }
 
   // ---------------- TikTok (ranking de videos del mes) ----------------
-  if (x.tiktokVideos && x.tiktokVideos.length) {
+  const prevTop = ((acc.tiktok || {}).topPosts || {})[MES];
+  if (x.tiktokVideos && x.tiktokVideos.length && (!prevTop || prevTop.source === 'Metricool (conector)')) {   // no pisa rankings cargados a mano desde TikTok Studio
     acc.tiktok = acc.tiktok || {};
     acc.tiktok.topPosts = acc.tiktok.topPosts || {};
     const it = function (v, campo) { return { titulo: shortCaption(v[1]).slice(0, 70) + (shortCaption(v[1]).length > 70 ? '…' : ''), valor: +v[campo] || 0, totalViews: +v[2] || 0, fechaRelativa: fecha(v[0]) }; };
     const byViews = x.tiktokVideos.slice().sort(function (a, b) { return +b[2] - +a[2]; }).slice(0, 6).map(function (v) { return it(v, 2); });
     const byLikes = x.tiktokVideos.slice().sort(function (a, b) { return +b[3] - +a[3]; }).slice(0, 6).map(function (v) { return it(v, 3); });
-    acc.tiktok.topPosts[MES] = { updatedAt: new Date().toISOString().slice(0, 10), ventana: 'Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)', porVisualizaciones: byViews, porMeGusta: byLikes };
+    acc.tiktok.topPosts[MES] = { source: 'Metricool (conector)', updatedAt: new Date().toISOString().slice(0, 10), ventana: 'Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)', porVisualizaciones: byViews, porMeGusta: byLikes };
   }
 });
 

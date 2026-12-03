@@ -2833,82 +2833,159 @@
             ]
           },
           "2026-11": {
-            "updatedAt": "2026-12-02",
-            "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "ventana": "Últimos 28 días (al 2 de diciembre)",
             "porVisualizaciones": [
               {
-                "titulo": "No existe una cámara de seguridad ideal para todos los espacios.",
-                "valor": 10483,
-                "totalViews": 10483,
-                "fechaRelativa": "2026-11-18"
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios. La elección correcta depende de qué...",
+                "valor": 10000,
+                "totalViews": 10000,
+                "fechaRelativa": "hace 2 sem"
               },
               {
-                "titulo": "No todas las cámaras de seguridad hacen lo mismo.",
-                "valor": 7808,
-                "totalViews": 7808,
-                "fechaRelativa": "2026-11-06"
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo. La diferencia está en elegir la tecnología según lo...",
+                "valor": 7800,
+                "totalViews": 7800,
+                "fechaRelativa": "hace 1 mes"
               },
               {
-                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia.",
-                "valor": 6061,
-                "totalViews": 6061,
-                "fechaRelativa": "2026-11-16"
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia. Un botón de pánico permite...",
+                "valor": 6100,
+                "totalViews": 6100,
+                "fechaRelativa": "hace 2 sem"
               },
               {
-                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigila…",
-                "valor": 3597,
-                "totalViews": 3597,
-                "fechaRelativa": "2026-11-09"
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigilancia. Con una solución NASS,...",
+                "valor": 3600,
+                "totalViews": 3600,
+                "fechaRelativa": "hace 3 sem"
               },
               {
-                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio…",
-                "valor": 2807,
-                "totalViews": 2807,
-                "fechaRelativa": "2026-11-03"
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio? Esa es la primera...",
+                "valor": 2800,
+                "totalViews": 2800,
+                "fechaRelativa": "hace 1 mes"
               },
               {
-                "titulo": "Tus cámaras de seguridad también pueden convertirse en información par…",
-                "valor": 2106,
-                "totalViews": 2106,
-                "fechaRelativa": "2026-11-13"
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información para tomar mejores...",
+                "valor": 2100,
+                "totalViews": 2100,
+                "fechaRelativa": "hace 3 sem"
+              }
+            ],
+            "porNuevosEspectadores": [
+              {
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios. La elección correcta depende de qué...",
+                "valor": 9600,
+                "totalViews": 10000,
+                "fechaRelativa": "hace 2 sem"
+              },
+              {
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo. La diferencia está en elegir la tecnología según lo...",
+                "valor": 7600,
+                "totalViews": 7800,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia. Un botón de pánico permite...",
+                "valor": 5000,
+                "totalViews": 6100,
+                "fechaRelativa": "hace 2 sem"
+              },
+              {
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigilancia. Con una solución NASS,...",
+                "valor": 2800,
+                "totalViews": 3600,
+                "fechaRelativa": "hace 3 sem"
+              },
+              {
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio? Esa es la primera...",
+                "valor": 2500,
+                "totalViews": 2800,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información para tomar mejores...",
+                "valor": 1600,
+                "totalViews": 2100,
+                "fechaRelativa": "hace 3 sem"
               }
             ],
             "porMeGusta": [
               {
-                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia.",
-                "valor": 1517,
-                "totalViews": 6061,
-                "fechaRelativa": "2026-11-16"
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia. Un botón de pánico permite...",
+                "valor": 1500,
+                "totalViews": 6100,
+                "fechaRelativa": "hace 2 sem"
               },
               {
-                "titulo": "No todas las cámaras de seguridad hacen lo mismo.",
-                "valor": 1475,
-                "totalViews": 7808,
-                "fechaRelativa": "2026-11-06"
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo. La diferencia está en elegir la tecnología según lo...",
+                "valor": 1500,
+                "totalViews": 7800,
+                "fechaRelativa": "hace 1 mes"
               },
               {
-                "titulo": "No existe una cámara de seguridad ideal para todos los espacios.",
-                "valor": 1314,
-                "totalViews": 10483,
-                "fechaRelativa": "2026-11-18"
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios. La elección correcta depende de qué...",
+                "valor": 1300,
+                "totalViews": 10000,
+                "fechaRelativa": "hace 2 sem"
               },
               {
-                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio…",
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio? Esa es la primera...",
                 "valor": 861,
-                "totalViews": 2807,
-                "fechaRelativa": "2026-11-03"
+                "totalViews": 2800,
+                "fechaRelativa": "hace 1 mes"
               },
               {
-                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigila…",
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigilancia. Con una solución NASS,...",
                 "valor": 622,
-                "totalViews": 3597,
-                "fechaRelativa": "2026-11-09"
+                "totalViews": 3600,
+                "fechaRelativa": "hace 3 sem"
               },
               {
-                "titulo": "Tus cámaras de seguridad también pueden convertirse en información par…",
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información para tomar mejores...",
                 "valor": 397,
-                "totalViews": 2106,
-                "fechaRelativa": "2026-11-13"
+                "totalViews": 2100,
+                "fechaRelativa": "hace 3 sem"
+              }
+            ],
+            "porNuevosSeguidores": [
+              {
+                "titulo": "En una emergencia, simplificar la reacción puede marcar la diferencia. Un botón de pánico permite...",
+                "valor": 74,
+                "totalViews": 6100,
+                "fechaRelativa": "hace 2 sem"
+              },
+              {
+                "titulo": "No todas las cámaras de seguridad hacen lo mismo. La diferencia está en elegir la tecnología según lo...",
+                "valor": 70,
+                "totalViews": 7800,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "Irte de viaje no debería convertir tu celular en una central de vigilancia. Con una solución NASS,...",
+                "valor": 45,
+                "totalViews": 3600,
+                "fechaRelativa": "hace 3 sem"
+              },
+              {
+                "titulo": "No existe una cámara de seguridad ideal para todos los espacios. La elección correcta depende de qué...",
+                "valor": 37,
+                "totalViews": 10000,
+                "fechaRelativa": "hace 2 sem"
+              },
+              {
+                "titulo": "¿Te recomendaron cámaras de seguridad sin preguntar cómo es tu espacio? Esa es la primera...",
+                "valor": 29,
+                "totalViews": 2800,
+                "fechaRelativa": "hace 1 mes"
+              },
+              {
+                "titulo": "Tus cámaras de seguridad también pueden convertirse en información para tomar mejores...",
+                "valor": 15,
+                "totalViews": 2100,
+                "fechaRelativa": "hace 3 sem"
               }
             ]
           }
@@ -3114,6 +3191,180 @@
               "nota": "Durante los últimos 7 días, la mayoría de tus seguidores estuvieron activos el 3 de noviembre a la 1pm.",
               "ventana": "Últimos 7 días"
             }
+          },
+          "2026-11": {
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "periodo": "Noviembre 2026",
+            "espectadores": {
+              "total": 29600,
+              "nuevos": 29600,
+              "ventana": "Últimos 28 días (5 nov – 2 dic)",
+              "nota": "Dos picos fuertes: el 7 de noviembre y el 28-29 de noviembre (más de 7.000 espectadores nuevos por día). Casi todos son espectadores nuevos.",
+              "nuevosDeltaPct": 1808.9,
+              "totalDeltaPct": 1720.8
+            },
+            "seguidores": {
+              "total": 179,
+              "netos": 17,
+              "ventana": "Últimos 28 días (al 1 de diciembre)",
+              "netosDeltaPct": 1600
+            },
+            "sexo": [
+              [
+                "Hombres",
+                79
+              ],
+              [
+                "Mujeres",
+                21
+              ],
+              [
+                "Otro",
+                0
+              ]
+            ],
+            "edad": [
+              [
+                "18-24",
+                32.1
+              ],
+              [
+                "25-34",
+                33.7
+              ],
+              [
+                "35-44",
+                15.1
+              ],
+              [
+                "45-54",
+                10.1
+              ],
+              [
+                "55+",
+                9
+              ]
+            ],
+            "ubicaciones": [
+              [
+                "Venezuela",
+                17.8
+              ],
+              [
+                "Colombia",
+                14.8
+              ],
+              [
+                "Guatemala",
+                13.1
+              ],
+              [
+                "Bolivia",
+                7.5
+              ],
+              [
+                "Paraguay",
+                5.5
+              ],
+              [
+                "Nicaragua",
+                5.3
+              ],
+              [
+                "República Dominicana",
+                5.2
+              ],
+              [
+                "Ecuador",
+                4.9
+              ],
+              [
+                "Argentina",
+                4.5
+              ]
+            ],
+            "seguidoresPerfil": {
+              "sexo": [
+                [
+                  "Hombres",
+                  79
+                ],
+                [
+                  "Mujeres",
+                  21
+                ],
+                [
+                  "Otro",
+                  0
+                ]
+              ],
+              "edad": [
+                [
+                  "18-24",
+                  8.3
+                ],
+                [
+                  "25-34",
+                  26.2
+                ],
+                [
+                  "35-44",
+                  33.3
+                ],
+                [
+                  "45-54",
+                  16.1
+                ],
+                [
+                  "55+",
+                  16.1
+                ]
+              ],
+              "ubicaciones": [
+                [
+                  "Colombia",
+                  71.9
+                ],
+                [
+                  "Venezuela",
+                  4.5
+                ],
+                [
+                  "Argentina",
+                  1.7
+                ],
+                [
+                  "Estados Unidos",
+                  1.7
+                ],
+                [
+                  "Perú",
+                  1.1
+                ],
+                [
+                  "Paraguay",
+                  1.1
+                ],
+                [
+                  "Otros",
+                  15.6
+                ]
+              ]
+            },
+            "actividadEspectadores": {
+              "dia": "30 de noviembre",
+              "horaDesde": "15:00",
+              "horaHasta": "16:00",
+              "nota": "En los últimos 7 días, tus espectadores estuvieron más activos el 30 nov entre las 3pm y las 4pm.",
+              "ventana": "Últimos 7 días"
+            },
+            "actividadSeguidores": {
+              "dia": "1 de diciembre",
+              "hora": "13:00",
+              "nota": "Durante los últimos 7 días, la mayoría de tus seguidores estuvieron activos el 1 de diciembre a la 1pm.",
+              "ventana": "Últimos 7 días"
+            }
           }
         },
         "contenido": {
@@ -3244,6 +3495,83 @@
               [
                 "venta de camarada de seguridad dahua en cali",
                 1.4
+              ]
+            ]
+          },
+          "2026-11": {
+            "source": "TikTok Studio (capturas)",
+            "updatedAt": "2026-12-03",
+            "periodo": "Noviembre 2026",
+            "ventana": "1 – 30 de noviembre",
+            "stats": {
+              "visualizacionesVideos": {
+                "total": 37100,
+                "delta": 34100,
+                "deltaPct": 1144.9
+              },
+              "visualizacionesPerfil": {
+                "total": 112,
+                "delta": 100,
+                "deltaPct": 833.3
+              },
+              "meGusta": {
+                "total": 6500,
+                "delta": 6100,
+                "deltaPct": 1586.2
+              },
+              "comentarios": {
+                "total": 5,
+                "delta": 5,
+                "deltaPct": null
+              },
+              "compartidos": {
+                "total": 15,
+                "delta": 14,
+                "deltaPct": 1400
+              }
+            },
+            "fuenteTrafico": [
+              [
+                "Para ti",
+                98.8
+              ],
+              [
+                "Perfil personal",
+                0.7
+              ],
+              [
+                "Siguiendo",
+                0.4
+              ],
+              [
+                "Buscar",
+                0
+              ],
+              [
+                "Sonido",
+                0
+              ]
+            ],
+            "consultasBusqueda": [
+              [
+                "camaras de seguridad en centro comercial la fortuna cali",
+                0.8
+              ],
+              [
+                "Camaras de seguridad en cali",
+                0.8
+              ],
+              [
+                "buco trabajo como técnico en seguridad electrónica",
+                0.8
+              ],
+              [
+                "Vulnerabilidades camara de seguridad",
+                0.8
+              ],
+              [
+                "TecnologiaEnSeguridad",
+                0.8
               ]
             ]
           }

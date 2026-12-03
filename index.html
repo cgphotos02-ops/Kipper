@@ -2369,7 +2369,7 @@
 
   fetch('data/social.json', { cache: 'no-store' })
     .then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (data) { if (data && data.accounts) { SOCIAL = data; buildMonthOptions(); renderSocial(currentAccount()); } })
+    .then(function (data) { if (data && data.accounts) { SOCIAL = data; buildMonthOptions(); refreshAccount(); } })   // refreshAccount también actualiza el aviso del mes
     .catch(function () { /* sin archivo: se quedan los estados vacíos */ });
 
   // ---------- Seguimiento de contenidos (data/seguimiento.json, generado del Excel) ----------

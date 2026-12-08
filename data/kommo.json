@@ -206,7 +206,7 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-06T01:25:55.617Z",
+  "generatedAt": "2026-12-08T01:09:02.740Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
@@ -480,7 +480,7 @@
           "won": 0,
           "lost": 1,
           "open": 11,
-          "stale": 5,
+          "stale": 8,
           "winRate": 0,
           "lossRate": 8.3,
           "closedWinRate": 0,
@@ -563,7 +563,7 @@
               "pipeline": "Agente Dapta",
               "sort": 50,
               "count": 3,
-              "stale": 0
+              "stale": 3
             },
             {
               "name": "No interesado",
@@ -584,7 +584,7 @@
       },
       "open": {
         "open": 11,
-        "stale": 5,
+        "stale": 8,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -612,7 +612,7 @@
             "pipeline": "Agente Dapta",
             "sort": 50,
             "count": 3,
-            "stale": 0
+            "stale": 3
           },
           {
             "name": "No interesado",
@@ -633,7 +633,7 @@
           {
             "name": "KipperSAS",
             "open": 11,
-            "stale": 5
+            "stale": 8
           }
         ]
       }
@@ -937,7 +937,7 @@
           "won": 0,
           "lost": 0,
           "open": 11,
-          "stale": 5,
+          "stale": 8,
           "winRate": 0,
           "lossRate": 0,
           "closedWinRate": null,
@@ -1007,7 +1007,7 @@
               "pipeline": "Agente Dapta",
               "sort": 50,
               "count": 3,
-              "stale": 0
+              "stale": 3
             },
             {
               "name": "No interesado",
@@ -1028,7 +1028,7 @@
       },
       "open": {
         "open": 11,
-        "stale": 5,
+        "stale": 8,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -1056,7 +1056,7 @@
             "pipeline": "Agente Dapta",
             "sort": 50,
             "count": 3,
-            "stale": 0
+            "stale": 3
           },
           {
             "name": "No interesado",
@@ -1077,7 +1077,7 @@
           {
             "name": "KipperSAS",
             "open": 11,
-            "stale": 5
+            "stale": 8
           }
         ]
       }

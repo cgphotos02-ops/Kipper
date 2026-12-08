@@ -804,28 +804,28 @@
         },
         "2026-12": {
           "username": "proviserseguridad",
-          "followers": 4782,
+          "followers": 4787,
           "following": 570,
-          "followersDelta": -1,
-          "acquired": 2,
-          "lost": 1,
-          "engagement": 0.15,
-          "engagementNote": "estimado con los posts y reels del período (7 interacciones ÷ 1 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
-          "views": 1057,
-          "avgDailyReach": 156,
-          "engagedAccounts": 18,
-          "postsInPeriod": 4,
+          "followersDelta": 4,
+          "acquired": 12,
+          "lost": 10,
+          "engagement": 0.3,
+          "engagementNote": "estimado con los posts y reels del período (43 interacciones ÷ 3 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 5395,
+          "avgDailyReach": 157,
+          "engagedAccounts": 67,
+          "postsInPeriod": 12,
           "bestTime": null,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 1,
-              "engagement": 76.09,
-              "interactions": 7,
-              "avgReach": 92,
-              "views": 231,
-              "likes": 7,
-              "saves": 0,
+              "count": 3,
+              "engagement": 102.14,
+              "interactions": 43,
+              "avgReach": 140,
+              "views": 954,
+              "likes": 42,
+              "saves": 1,
               "shares": 0
             },
             "reels": {
@@ -840,22 +840,46 @@
               "shares": 0
             },
             "stories": {
-              "count": 3,
-              "impressions": 0,
-              "avgReach": 0
+              "count": 9,
+              "impressions": 2153,
+              "avgReach": 222.11
             }
           },
           "topPosts": [
             {
               "date": "2026-12-02",
               "kind": "Carrusel",
-              "reach": 92,
-              "views": 231,
-              "likes": 7,
+              "reach": 187,
+              "views": 440,
+              "likes": 15,
+              "comments": 0,
+              "saves": 1,
+              "shares": 0,
+              "caption": "Llegó tu Wrapped 2026 de seguridad 🎧 ¿Cuántas de estas frases repetiste este año? Come…",
+              "url": null
+            },
+            {
+              "date": "2026-12-07",
+              "kind": "Imagen",
+              "reach": 132,
+              "views": 279,
+              "likes": 18,
               "comments": 0,
               "saves": 0,
               "shares": 0,
-              "caption": "Llegó tu Wrapped 2026 de seguridad 🎧 ¿Cuántas de estas frases repetiste este año? Come…",
+              "caption": "Esta Noche de Velitas encendemos una luz por cada una de las +200 empresas que confiaro…",
+              "url": null
+            },
+            {
+              "date": "2026-12-04",
+              "kind": "Carrusel",
+              "reach": 102,
+              "views": 235,
+              "likes": 9,
+              "comments": 0,
+              "saves": 0,
+              "shares": 0,
+              "caption": "Ver una señal tarde es verla cuando ya pasó.",
               "url": null
             }
           ],
@@ -864,47 +888,47 @@
             {
               "name": "Grupo Atlas Seguridad",
               "handle": "@grupoatlasseguridad",
-              "followers": 10989,
-              "posts": 1,
+              "followers": 11021,
+              "posts": 2,
               "reels": null,
-              "avgLikes": 5,
+              "avgLikes": 10,
               "avgComments": 0,
-              "engagement": 0.05
+              "engagement": 0.09
             },
             {
               "name": "Alarmas | Monitoreo | Rastreo Vehicular",
               "handle": "@telesentinel_colombia",
-              "followers": 10473,
-              "posts": 2,
-              "reels": null,
-              "avgLikes": 8.5,
-              "avgComments": 0,
-              "engagement": 0.08
+              "followers": 10492,
+              "posts": 3,
+              "reels": 1,
+              "avgLikes": 15.5,
+              "avgComments": 0.25,
+              "engagement": 0.15
             },
             {
               "name": "Oszford Seguridad Privada Cali",
               "handle": "@seguridadprivadaoszford",
-              "followers": 6344,
+              "followers": 6339,
               "posts": null,
-              "reels": 1,
-              "avgLikes": 9,
+              "reels": 2,
+              "avgLikes": 14.5,
               "avgComments": 0,
-              "engagement": 0.14
+              "engagement": 0.23
             },
             {
               "name": "Seguridad Omega",
               "handle": "@seguridadomegaco",
-              "followers": 3073,
-              "posts": null,
-              "reels": null,
-              "avgLikes": null,
-              "avgComments": null,
-              "engagement": null
+              "followers": 3084,
+              "posts": 1,
+              "reels": 1,
+              "avgLikes": 13.5,
+              "avgComments": 1.5,
+              "engagement": 0.49
             },
             {
               "name": "Sotech Seguridad y Tecnología",
               "handle": "@sotechdecolombia",
-              "followers": 342,
+              "followers": 341,
               "posts": null,
               "reels": null,
               "avgLikes": null,
@@ -915,19 +939,19 @@
           "cities": [
             [
               "Santiago de Cali",
-              28.32
+              28.42
             ],
             [
               "Bogotá",
-              17.45
+              17.32
             ],
             [
               "Medellín",
-              4.26
+              4.36
             ],
             [
               "Jamundí",
-              2.98
+              3.02
             ],
             [
               "Palmira",
@@ -947,11 +971,11 @@
             "gender": [
               [
                 "Hombres",
-                52.51
+                52.56
               ],
               [
                 "Mujeres",
-                34.51
+                34.46
               ],
               [
                 "Sin especificar",
@@ -965,23 +989,23 @@
               ],
               [
                 "18-24",
-                5.51
+                5.45
               ],
               [
                 "25-34",
-                36.17
+                36.1
               ],
               [
                 "35-44",
-                34.57
+                34.63
               ],
               [
                 "45-54",
-                17.02
+                17.1
               ],
               [
                 "55-64",
-                5.09
+                5.08
               ],
               [
                 "65+",
@@ -1180,24 +1204,24 @@
           ]
         },
         "2026-12": {
-          "followers": 15460,
-          "followersDelta": 3,
-          "acquired": 3,
-          "lost": 1,
-          "views": 869,
-          "pageVisits": 65,
-          "postsInPeriod": 2,
+          "followers": 15459,
+          "followersDelta": 2,
+          "acquired": 7,
+          "lost": 8,
+          "views": 3827,
+          "pageVisits": 170,
+          "postsInPeriod": 11,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 1,
-              "engagement": 87.72,
-              "interactions": 15,
-              "avgReach": 171,
-              "views": 260,
-              "reactions": 2,
-              "shares": 1,
-              "clicks": 12
+              "count": 3,
+              "engagement": 55.16,
+              "interactions": 31,
+              "avgReach": 187,
+              "views": 852,
+              "reactions": 9,
+              "shares": 2,
+              "clicks": 20
             },
             "reels": {
               "count": 0,
@@ -1206,13 +1230,13 @@
               "likes": 0
             },
             "stories": {
-              "count": 1
+              "count": 8
             }
           },
           "cities": [
             [
               "Cali",
-              33.21
+              33.22
             ],
             [
               "Bogotá",
@@ -2043,21 +2067,21 @@
           },
           "2026-12": {
             "source": "Metricool (conector)",
-            "updatedAt": "2026-12-03",
+            "updatedAt": "2026-12-08",
             "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
             "porVisualizaciones": [
               {
                 "titulo": "¿Cuántas de estas frases repetiste este año? Comenta tu personalidad: …",
-                "valor": 133,
-                "totalViews": 133,
+                "valor": 2345,
+                "totalViews": 2345,
                 "fechaRelativa": "2026-12-02"
               }
             ],
             "porMeGusta": [
               {
                 "titulo": "¿Cuántas de estas frases repetiste este año? Comenta tu personalidad: …",
-                "valor": 6,
-                "totalViews": 133,
+                "valor": 436,
+                "totalViews": 2345,
                 "fechaRelativa": "2026-12-02"
               }
             ]
@@ -2994,27 +3018,27 @@
         },
         "2026-12": {
           "username": "nasstecnologia",
-          "followers": 1816,
+          "followers": 1818,
           "following": 2858,
-          "followersDelta": 0,
-          "acquired": 0,
-          "lost": 0,
-          "engagement": 0.44,
-          "engagementNote": "estimado con los posts y reels del período (8 interacciones ÷ 1 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
-          "views": 241,
-          "avgDailyReach": 38,
-          "engagedAccounts": 10,
-          "postsInPeriod": 4,
+          "followersDelta": 2,
+          "acquired": 4,
+          "lost": 4,
+          "engagement": 0.88,
+          "engagementNote": "estimado con los posts y reels del período (32 interacciones ÷ 2 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 1954,
+          "avgDailyReach": 79,
+          "engagedAccounts": 36,
+          "postsInPeriod": 9,
           "bestTime": null,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 1,
-              "engagement": 250,
-              "interactions": 8,
-              "avgReach": 32,
-              "views": 93,
-              "likes": 8,
+              "count": 2,
+              "engagement": 301.89,
+              "interactions": 32,
+              "avgReach": 53,
+              "views": 249,
+              "likes": 32,
               "saves": 0,
               "shares": 0
             },
@@ -3030,22 +3054,34 @@
               "shares": 0
             },
             "stories": {
-              "count": 3,
-              "impressions": 0,
-              "avgReach": 0
+              "count": 7,
+              "impressions": 943,
+              "avgReach": 128
             }
           },
           "topPosts": [
             {
               "date": "2026-12-02",
               "kind": "Carrusel",
-              "reach": 32,
-              "views": 93,
-              "likes": 8,
+              "reach": 59,
+              "views": 151,
+              "likes": 18,
               "comments": 0,
               "saves": 0,
               "shares": 0,
               "caption": "Llegó el Wrapped 2026 de tu casa 🎧 ¿Te suena alguna de estas frases? Comenta si eres e…",
+              "url": null
+            },
+            {
+              "date": "2026-12-07",
+              "kind": "Imagen",
+              "reach": 47,
+              "views": 98,
+              "likes": 14,
+              "comments": 0,
+              "saves": 0,
+              "shares": 0,
+              "caption": "Esta noche prende las velitas, apaga el celular y disfruta con los tuyos.",
               "url": null
             }
           ],
@@ -3054,7 +3090,7 @@
             {
               "name": "SYTEC",
               "handle": "@sytec_",
-              "followers": 2226,
+              "followers": 2222,
               "posts": null,
               "reels": null,
               "avgLikes": null,
@@ -3075,19 +3111,19 @@
           "cities": [
             [
               "Santiago de Cali",
-              35.11
+              35
             ],
             [
               "Bogotá",
-              8.92
+              8.86
             ],
             [
               "Medellín",
-              3.42
+              3.37
             ],
             [
               "Jamundí",
-              3.08
+              3.14
             ],
             [
               "Palmira",
@@ -3107,7 +3143,7 @@
             "gender": [
               [
                 "Hombres",
-                49.36
+                49.52
               ],
               [
                 "Mujeres",
@@ -3115,7 +3151,7 @@
               ],
               [
                 "Sin especificar",
-                18.35
+                18.19
               ]
             ],
             "age": [
@@ -3133,11 +3169,11 @@
               ],
               [
                 "35-44",
-                33.41
+                33.35
               ],
               [
                 "45-54",
-                23.34
+                23.39
               ],
               [
                 "55-64",
@@ -3360,19 +3396,19 @@
           "followersDelta": 0,
           "acquired": 0,
           "lost": 0,
-          "views": 29,
-          "pageVisits": 1,
-          "postsInPeriod": 2,
+          "views": 94,
+          "pageVisits": 6,
+          "postsInPeriod": 5,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 1,
-              "engagement": 250,
-              "interactions": 2,
-              "avgReach": 8,
-              "views": 11,
+              "count": 2,
+              "engagement": 166.67,
+              "interactions": 3,
+              "avgReach": 9,
+              "views": 24,
               "reactions": 0,
-              "shares": 0,
+              "shares": 1,
               "clicks": 2
             },
             "reels": {
@@ -3382,7 +3418,7 @@
               "likes": 0
             },
             "stories": {
-              "count": 1
+              "count": 3
             }
           },
           "cities": [
@@ -3813,21 +3849,21 @@
           },
           "2026-12": {
             "source": "Metricool (conector)",
-            "updatedAt": "2026-12-03",
+            "updatedAt": "2026-12-08",
             "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
             "porVisualizaciones": [
               {
                 "titulo": "¿Te suena alguna de estas frases? Comenta si eres el 1, el 2 o el 3. P…",
-                "valor": 145,
-                "totalViews": 145,
+                "valor": 2482,
+                "totalViews": 2482,
                 "fechaRelativa": "2026-12-02"
               }
             ],
             "porMeGusta": [
               {
                 "titulo": "¿Te suena alguna de estas frases? Comenta si eres el 1, el 2 o el 3. P…",
-                "valor": 3,
-                "totalViews": 145,
+                "valor": 562,
+                "totalViews": 2482,
                 "fechaRelativa": "2026-12-02"
               }
             ]

@@ -158,7 +158,7 @@
       ]
     ],
     "contactosError": null,
-    "contactosLeidos": 1445,
+    "contactosLeidos": 1446,
     "fuentes": [
       [
         "fuente 75089",
@@ -179,9 +179,9 @@
     ],
     "fuentesError": null,
     "conversaciones": {
-      "total": 1699,
+      "total": 1701,
       "porOrigen": {
-        "instagram_business": 171,
+        "instagram_business": 173,
         "facebook": 258,
         "waba": 1053,
         "com.amocrm.amocrmwa": 217
@@ -206,7 +206,7 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-08T01:09:02.740Z",
+  "generatedAt": "2026-12-08T22:59:15.706Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
@@ -480,7 +480,7 @@
           "won": 0,
           "lost": 1,
           "open": 11,
-          "stale": 8,
+          "stale": 9,
           "winRate": 0,
           "lossRate": 8.3,
           "closedWinRate": 0,
@@ -556,7 +556,7 @@
               "pipeline": "Agente Dapta",
               "sort": 40,
               "count": 1,
-              "stale": 0
+              "stale": 1
             },
             {
               "name": "Interesado / Calificado",
@@ -584,7 +584,7 @@
       },
       "open": {
         "open": 11,
-        "stale": 8,
+        "stale": 9,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -605,7 +605,7 @@
             "pipeline": "Agente Dapta",
             "sort": 40,
             "count": 1,
-            "stale": 0
+            "stale": 1
           },
           {
             "name": "Interesado / Calificado",
@@ -633,7 +633,7 @@
           {
             "name": "KipperSAS",
             "open": 11,
-            "stale": 8
+            "stale": 9
           }
         ]
       }
@@ -937,7 +937,7 @@
           "won": 0,
           "lost": 0,
           "open": 11,
-          "stale": 8,
+          "stale": 9,
           "winRate": 0,
           "lossRate": 0,
           "closedWinRate": null,
@@ -1000,7 +1000,7 @@
               "pipeline": "Agente Dapta",
               "sort": 40,
               "count": 1,
-              "stale": 0
+              "stale": 1
             },
             {
               "name": "Interesado / Calificado",
@@ -1028,7 +1028,7 @@
       },
       "open": {
         "open": 11,
-        "stale": 8,
+        "stale": 9,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -1049,7 +1049,7 @@
             "pipeline": "Agente Dapta",
             "sort": 40,
             "count": 1,
-            "stale": 0
+            "stale": 1
           },
           {
             "name": "Interesado / Calificado",
@@ -1077,7 +1077,7 @@
           {
             "name": "KipperSAS",
             "open": 11,
-            "stale": 8
+            "stale": 9
           }
         ]
       }

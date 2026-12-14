@@ -341,6 +341,73 @@
         }
       ],
       "note": "Meta muestra todas las pautas de octubre como inactivas al 4 de noviembre. \"Modo vacaciones\" (Nass) y \"Seguridad oficial del Giro de Rigo\" (Proviser) terminaron el 31 de octubre; \"Giro de Rigo - Manual\" (Proviser) estaba programada hasta el 13 de noviembre."
+    },
+    "2026-12": {
+      "updatedAt": "2026-12-14T14:59:53.234Z",
+      "source": "Meta Ads (conector) + Kommo, corte 14 dic 2026",
+      "period": {
+        "start": "2026-12-09",
+        "end": "2026-12-14"
+      },
+      "note": "Corte de la semana 1 (9–14 dic); las pautas siguen hasta el 31 dic. Calidad en Kommo: NASS 14 leads, 13 piden un servicio (cámaras de seguridad, alarma, asesoría, compra de equipos) y 1 pidió vacantes; 4 ya calificados. PROVISER 5 leads y los 5 marcaron «Busco empleo»: 0 clientes por ahora.",
+      "rows": [
+        {
+          "budgetType": "Total",
+          "resInd": "actions:lead",
+          "igVisits": 0,
+          "igFollows": 0,
+          "interactions": 0,
+          "status": {
+            "k": "active",
+            "label": "Activa",
+            "cls": "good"
+          },
+          "statusRaw": "active",
+          "name": "NASS | Clientes potenciales | Base PH + similares | Dic 2026",
+          "brand": "Nass Tecnología",
+          "start": "2026-12-09",
+          "end": "2026-12-31",
+          "reach": 1897,
+          "freq": 1.627306,
+          "impr": 3087,
+          "results": 14,
+          "cpr": 5158,
+          "budget": 300000,
+          "spend": 72205,
+          "cpm": 23390,
+          "linkClicks": 59,
+          "cpcLink": 1223.8135593220338,
+          "ctrLink": 1.9112406867508906
+        },
+        {
+          "budgetType": "Total",
+          "resInd": "actions:lead",
+          "igVisits": 0,
+          "igFollows": 0,
+          "interactions": 0,
+          "status": {
+            "k": "active",
+            "label": "Activa",
+            "cls": "good"
+          },
+          "statusRaw": "active",
+          "name": "PROVISER | Clientes potenciales | 2 toques | Dic 2026",
+          "brand": "Proviser Seguridad",
+          "start": "2026-12-10",
+          "end": "2026-12-31",
+          "reach": 3248,
+          "freq": 2.368227,
+          "impr": 7692,
+          "results": 5,
+          "cpr": 11304,
+          "budget": 300000,
+          "spend": 56519,
+          "cpm": 7348,
+          "linkClicks": 60,
+          "cpcLink": 941.9833333333333,
+          "ctrLink": 0.7800312012480499
+        }
+      ]
     }
   }
 }

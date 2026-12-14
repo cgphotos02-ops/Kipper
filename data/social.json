@@ -804,29 +804,29 @@
         },
         "2026-12": {
           "username": "proviserseguridad",
-          "followers": 4787,
+          "followers": 4792,
           "following": 570,
-          "followersDelta": 4,
-          "acquired": 12,
-          "lost": 10,
-          "engagement": 0.3,
-          "engagementNote": "estimado con los posts y reels del período (43 interacciones ÷ 3 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
-          "views": 5395,
-          "avgDailyReach": 157,
-          "engagedAccounts": 67,
-          "postsInPeriod": 12,
+          "followersDelta": 9,
+          "acquired": 22,
+          "lost": 15,
+          "engagement": 0.46,
+          "engagementNote": "estimado con los posts y reels del período (89 interacciones ÷ 4 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 8017,
+          "avgDailyReach": 188,
+          "engagedAccounts": 121,
+          "postsInPeriod": 13,
           "bestTime": null,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 3,
-              "engagement": 102.14,
-              "interactions": 43,
-              "avgReach": 140,
-              "views": 954,
-              "likes": 42,
+              "count": 4,
+              "engagement": 97.27,
+              "interactions": 89,
+              "avgReach": 229,
+              "views": 1941,
+              "likes": 85,
               "saves": 1,
-              "shares": 0
+              "shares": 3
             },
             "reels": {
               "count": 0,
@@ -847,10 +847,34 @@
           },
           "topPosts": [
             {
+              "date": "2026-12-10",
+              "kind": "Carrusel",
+              "reach": 359,
+              "views": 747,
+              "likes": 37,
+              "comments": 0,
+              "saves": 0,
+              "shares": 3,
+              "caption": "Este año el Grinch se quedó con las ganas 🎄",
+              "url": null
+            },
+            {
+              "date": "2026-12-07",
+              "kind": "Imagen",
+              "reach": 225,
+              "views": 438,
+              "likes": 23,
+              "comments": 0,
+              "saves": 0,
+              "shares": 0,
+              "caption": "Esta Noche de Velitas encendemos una luz por cada una de las +200 empresas que confiaro…",
+              "url": null
+            },
+            {
               "date": "2026-12-02",
               "kind": "Carrusel",
-              "reach": 187,
-              "views": 440,
+              "reach": 209,
+              "views": 484,
               "likes": 15,
               "comments": 0,
               "saves": 1,
@@ -859,23 +883,11 @@
               "url": null
             },
             {
-              "date": "2026-12-07",
-              "kind": "Imagen",
-              "reach": 132,
-              "views": 279,
-              "likes": 18,
-              "comments": 0,
-              "saves": 0,
-              "shares": 0,
-              "caption": "Esta Noche de Velitas encendemos una luz por cada una de las +200 empresas que confiaro…",
-              "url": null
-            },
-            {
               "date": "2026-12-04",
               "kind": "Carrusel",
-              "reach": 102,
-              "views": 235,
-              "likes": 9,
+              "reach": 122,
+              "views": 272,
+              "likes": 10,
               "comments": 0,
               "saves": 0,
               "shares": 0,
@@ -888,42 +900,42 @@
             {
               "name": "Grupo Atlas Seguridad",
               "handle": "@grupoatlasseguridad",
-              "followers": 11021,
-              "posts": 2,
+              "followers": 11048,
+              "posts": 3,
               "reels": null,
-              "avgLikes": 10,
+              "avgLikes": 9,
               "avgComments": 0,
-              "engagement": 0.09
+              "engagement": 0.08
             },
             {
               "name": "Alarmas | Monitoreo | Rastreo Vehicular",
               "handle": "@telesentinel_colombia",
-              "followers": 10492,
-              "posts": 3,
-              "reels": 1,
-              "avgLikes": 15.5,
-              "avgComments": 0.25,
-              "engagement": 0.15
+              "followers": 10527,
+              "posts": 4,
+              "reels": 2,
+              "avgLikes": 18.5,
+              "avgComments": 1,
+              "engagement": 0.19
             },
             {
               "name": "Oszford Seguridad Privada Cali",
               "handle": "@seguridadprivadaoszford",
-              "followers": 6339,
+              "followers": 6347,
               "posts": null,
-              "reels": 2,
-              "avgLikes": 14.5,
-              "avgComments": 0,
-              "engagement": 0.23
+              "reels": 3,
+              "avgLikes": 18,
+              "avgComments": 0.33,
+              "engagement": 0.29
             },
             {
               "name": "Seguridad Omega",
               "handle": "@seguridadomegaco",
-              "followers": 3084,
+              "followers": 3101,
               "posts": 1,
               "reels": 1,
-              "avgLikes": 13.5,
-              "avgComments": 1.5,
-              "engagement": 0.49
+              "avgLikes": 16,
+              "avgComments": 2,
+              "engagement": 0.58
             },
             {
               "name": "Sotech Seguridad y Tecnología",
@@ -939,23 +951,23 @@
           "cities": [
             [
               "Santiago de Cali",
-              28.42
+              28.43
             ],
             [
               "Bogotá",
-              17.32
+              17.25
             ],
             [
               "Medellín",
-              4.36
-            ],
-            [
-              "Jamundí",
-              3.02
+              4.29
             ],
             [
               "Palmira",
-              2.94
+              2.85
+            ],
+            [
+              "Jamundí",
+              2.8
             ]
           ],
           "countries": [
@@ -971,15 +983,15 @@
             "gender": [
               [
                 "Hombres",
-                52.56
+                52.57
               ],
               [
                 "Mujeres",
-                34.46
+                34.49
               ],
               [
                 "Sin especificar",
-                12.98
+                12.94
               ]
             ],
             "age": [
@@ -989,27 +1001,27 @@
               ],
               [
                 "18-24",
-                5.45
+                5.48
               ],
               [
                 "25-34",
-                36.1
+                36
               ],
               [
                 "35-44",
-                34.63
+                34.59
               ],
               [
                 "45-54",
-                17.1
+                17.17
               ],
               [
                 "55-64",
-                5.08
+                5.1
               ],
               [
                 "65+",
-                1.51
+                1.53
               ]
             ]
           }
@@ -1204,24 +1216,24 @@
           ]
         },
         "2026-12": {
-          "followers": 15459,
-          "followersDelta": 2,
-          "acquired": 7,
-          "lost": 8,
-          "views": 3827,
-          "pageVisits": 170,
-          "postsInPeriod": 11,
+          "followers": 15456,
+          "followersDelta": -1,
+          "acquired": 15,
+          "lost": 14,
+          "views": 13282,
+          "pageVisits": 263,
+          "postsInPeriod": 13,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 3,
-              "engagement": 55.16,
-              "interactions": 31,
-              "avgReach": 187,
-              "views": 852,
-              "reactions": 9,
-              "shares": 2,
-              "clicks": 20
+              "count": 4,
+              "engagement": 94.63,
+              "interactions": 178,
+              "avgReach": 470,
+              "views": 2967,
+              "reactions": 25,
+              "shares": 3,
+              "clicks": 150
             },
             "reels": {
               "count": 0,
@@ -1230,29 +1242,29 @@
               "likes": 0
             },
             "stories": {
-              "count": 8
+              "count": 9
             }
           },
           "cities": [
             [
               "Cali",
-              33.22
+              33.06
             ],
             [
               "Bogotá",
-              10.99
+              11.01
             ],
             [
               "Medellín",
-              2.2
+              2.21
             ],
             [
               "Jamundí",
-              2.01
+              1.96
             ],
             [
               "Cartagena de Indias",
-              1.97
+              1.94
             ]
           ]
         }
@@ -2067,21 +2079,21 @@
           },
           "2026-12": {
             "source": "Metricool (conector)",
-            "updatedAt": "2026-12-08",
+            "updatedAt": "2026-12-14",
             "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
             "porVisualizaciones": [
               {
                 "titulo": "¿Cuántas de estas frases repetiste este año? Comenta tu personalidad: …",
-                "valor": 2345,
-                "totalViews": 2345,
+                "valor": 2381,
+                "totalViews": 2381,
                 "fechaRelativa": "2026-12-02"
               }
             ],
             "porMeGusta": [
               {
                 "titulo": "¿Cuántas de estas frases repetiste este año? Comenta tu personalidad: …",
-                "valor": 436,
-                "totalViews": 2345,
+                "valor": 440,
+                "totalViews": 2381,
                 "fechaRelativa": "2026-12-02"
               }
             ]
@@ -3018,27 +3030,27 @@
         },
         "2026-12": {
           "username": "nasstecnologia",
-          "followers": 1818,
-          "following": 2858,
-          "followersDelta": 2,
-          "acquired": 4,
-          "lost": 4,
-          "engagement": 0.88,
-          "engagementNote": "estimado con los posts y reels del período (32 interacciones ÷ 2 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
-          "views": 1954,
-          "avgDailyReach": 79,
-          "engagedAccounts": 36,
-          "postsInPeriod": 9,
+          "followers": 1824,
+          "following": 2855,
+          "followersDelta": 8,
+          "acquired": 13,
+          "lost": 7,
+          "engagement": 0.8,
+          "engagementNote": "estimado con los posts y reels del período (44 interacciones ÷ 3 piezas ÷ seguidores, misma fórmula que la tabla de competidores)",
+          "views": 4792,
+          "avgDailyReach": 159,
+          "engagedAccounts": 55,
+          "postsInPeriod": 10,
           "bestTime": null,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 2,
-              "engagement": 301.89,
-              "interactions": 32,
-              "avgReach": 53,
-              "views": 249,
-              "likes": 32,
+              "count": 3,
+              "engagement": 225.64,
+              "interactions": 44,
+              "avgReach": 65,
+              "views": 478,
+              "likes": 43,
               "saves": 0,
               "shares": 0
             },
@@ -3061,10 +3073,22 @@
           },
           "topPosts": [
             {
+              "date": "2026-12-07",
+              "kind": "Imagen",
+              "reach": 71,
+              "views": 135,
+              "likes": 16,
+              "comments": 0,
+              "saves": 0,
+              "shares": 0,
+              "caption": "Esta noche prende las velitas, apaga el celular y disfruta con los tuyos.",
+              "url": null
+            },
+            {
               "date": "2026-12-02",
               "kind": "Carrusel",
-              "reach": 59,
-              "views": 151,
+              "reach": 67,
+              "views": 172,
               "likes": 18,
               "comments": 0,
               "saves": 0,
@@ -3073,15 +3097,15 @@
               "url": null
             },
             {
-              "date": "2026-12-07",
-              "kind": "Imagen",
-              "reach": 47,
-              "views": 98,
-              "likes": 14,
-              "comments": 0,
+              "date": "2026-12-10",
+              "kind": "Carrusel",
+              "reach": 57,
+              "views": 171,
+              "likes": 9,
+              "comments": 1,
               "saves": 0,
               "shares": 0,
-              "caption": "Esta noche prende las velitas, apaga el celular y disfruta con los tuyos.",
+              "caption": "El Grinch vino de visita y se quedó con las ganas 🎄",
               "url": null
             }
           ],
@@ -3090,7 +3114,7 @@
             {
               "name": "SYTEC",
               "handle": "@sytec_",
-              "followers": 2222,
+              "followers": 2224,
               "posts": null,
               "reels": null,
               "avgLikes": null,
@@ -3100,7 +3124,7 @@
             {
               "name": "TANGO Colombia",
               "handle": "@tango_colombia",
-              "followers": 563,
+              "followers": 564,
               "posts": null,
               "reels": null,
               "avgLikes": null,
@@ -3111,23 +3135,23 @@
           "cities": [
             [
               "Santiago de Cali",
-              35
+              35.03
             ],
             [
               "Bogotá",
-              8.86
+              8.66
             ],
             [
               "Medellín",
-              3.37
+              3.35
             ],
             [
               "Jamundí",
-              3.14
+              3.18
             ],
             [
               "Palmira",
-              2.24
+              2.29
             ]
           ],
           "countries": [
@@ -3143,15 +3167,15 @@
             "gender": [
               [
                 "Hombres",
-                49.52
+                49.41
               ],
               [
                 "Mujeres",
-                32.29
+                32.35
               ],
               [
                 "Sin especificar",
-                18.19
+                18.24
               ]
             ],
             "age": [
@@ -3161,27 +3185,27 @@
               ],
               [
                 "18-24",
-                3.58
+                3.51
               ],
               [
                 "25-34",
-                24.4
+                24.09
               ],
               [
                 "35-44",
-                33.35
+                33.63
               ],
               [
                 "45-54",
-                23.39
+                23.37
               ],
               [
                 "55-64",
-                9.96
+                10.04
               ],
               [
                 "65+",
-                5.09
+                5.13
               ]
             ]
           }
@@ -3392,24 +3416,24 @@
           ]
         },
         "2026-12": {
-          "followers": 3582,
-          "followersDelta": 0,
+          "followers": 3580,
+          "followersDelta": -2,
           "acquired": 0,
-          "lost": 0,
-          "views": 94,
-          "pageVisits": 6,
-          "postsInPeriod": 5,
+          "lost": 2,
+          "views": 1774,
+          "pageVisits": 15,
+          "postsInPeriod": 7,
           "source": "Metricool (conector)",
           "content": {
             "posts": {
-              "count": 2,
-              "engagement": 166.67,
-              "interactions": 3,
-              "avgReach": 9,
-              "views": 24,
-              "reactions": 0,
+              "count": 3,
+              "engagement": 147.06,
+              "interactions": 5,
+              "avgReach": 11,
+              "views": 51,
+              "reactions": 1,
               "shares": 1,
-              "clicks": 2
+              "clicks": 3
             },
             "reels": {
               "count": 0,
@@ -3418,17 +3442,17 @@
               "likes": 0
             },
             "stories": {
-              "count": 3
+              "count": 4
             }
           },
           "cities": [
             [
               "Cali",
-              59.05
+              58.99
             ],
             [
               "Bogotá",
-              3.02
+              3.1
             ],
             [
               "Jamundí",
@@ -3440,7 +3464,7 @@
             ],
             [
               "Yumbo",
-              1.2
+              1.15
             ]
           ]
         }
@@ -3849,21 +3873,21 @@
           },
           "2026-12": {
             "source": "Metricool (conector)",
-            "updatedAt": "2026-12-08",
+            "updatedAt": "2026-12-14",
             "ventana": "Videos publicados en el mes, con sus visualizaciones y me gusta acumulados (Metricool)",
             "porVisualizaciones": [
               {
                 "titulo": "¿Te suena alguna de estas frases? Comenta si eres el 1, el 2 o el 3. P…",
-                "valor": 2482,
-                "totalViews": 2482,
+                "valor": 2487,
+                "totalViews": 2487,
                 "fechaRelativa": "2026-12-02"
               }
             ],
             "porMeGusta": [
               {
                 "titulo": "¿Te suena alguna de estas frases? Comenta si eres el 1, el 2 o el 3. P…",
-                "valor": 562,
-                "totalViews": 2482,
+                "valor": 563,
+                "totalViews": 2487,
                 "fechaRelativa": "2026-12-02"
               }
             ]

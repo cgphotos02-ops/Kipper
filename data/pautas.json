@@ -342,6 +342,102 @@
       ],
       "note": "Meta muestra todas las pautas de octubre como inactivas al 4 de noviembre. \"Modo vacaciones\" (Nass) y \"Seguridad oficial del Giro de Rigo\" (Proviser) terminaron el 31 de octubre; \"Giro de Rigo - Manual\" (Proviser) estaba programada hasta el 13 de noviembre."
     },
+    "2026-11": {
+      "updatedAt": "2026-12-14T15:01:26.912Z",
+      "source": "Meta Ads (conector), 1–30 nov 2026",
+      "period": {
+        "start": "2026-11-01",
+        "end": "2026-11-30"
+      },
+      "activeUntil": "2026-11-30",
+      "note": "Las campañas de formulario de noviembre corrieron del 6 al 30 de nov con 250.000 COP cada una. La de Giro de Rigo (Proviser, WhatsApp) siguió hasta el 13 de nov.",
+      "rows": [
+        {
+          "budgetType": "Total",
+          "igVisits": 0,
+          "igFollows": 0,
+          "interactions": 0,
+          "cpcLink": 1879.548872180451,
+          "ctrLink": 1.7290691627665107,
+          "cpr": 24998,
+          "status": {
+            "k": "done",
+            "label": "Finalizada",
+            "cls": "off"
+          },
+          "statusRaw": "completed",
+          "name": "NASS | Clientes potenciales | Formulario Dapta | Nov 2026",
+          "brand": "Nass Tecnología",
+          "start": "2026-11-06",
+          "end": "2026-11-30",
+          "reach": 3859,
+          "freq": 1.993263,
+          "impr": 7692,
+          "results": 10,
+          "resInd": "actions:lead",
+          "budget": 250000,
+          "spend": 249980,
+          "cpm": 32499,
+          "linkClicks": 133
+        },
+        {
+          "budgetType": "Total",
+          "igVisits": 0,
+          "igFollows": 0,
+          "interactions": 0,
+          "cpcLink": 482.4594594594595,
+          "ctrLink": 1.3169603132229935,
+          "cpr": 5206.541666666667,
+          "status": {
+            "k": "done",
+            "label": "Finalizada",
+            "cls": "off"
+          },
+          "statusRaw": "completed",
+          "name": "PROVISER | Clientes potenciales | Formulario | Nov 2026",
+          "brand": "Proviser Seguridad",
+          "start": "2026-11-06",
+          "end": "2026-11-30",
+          "reach": 11458,
+          "freq": 3.432798,
+          "impr": 39333,
+          "results": 48,
+          "resInd": "actions:lead",
+          "budget": 250000,
+          "spend": 249914,
+          "cpm": 6354,
+          "linkClicks": 518
+        },
+        {
+          "budgetType": "0",
+          "igVisits": 0,
+          "igFollows": 0,
+          "interactions": 0,
+          "cpcLink": 1669.7857142857142,
+          "ctrLink": 0.22898266274124962,
+          "cpr": 7792.333333333333,
+          "name": "Proviser - Giro de Rigo - Manual - 13/10/26",
+          "brand": "Proviser Seguridad",
+          "status": {
+            "k": "inactive",
+            "label": "Inactiva",
+            "cls": "off"
+          },
+          "statusRaw": "inactive",
+          "start": "2026-10-13",
+          "end": "2026-11-13",
+          "reach": 3640,
+          "freq": 1.67967,
+          "impr": 6114,
+          "results": 3,
+          "resInd": "actions:onsite_conversion.messaging_conversation_started_7d",
+          "budget": 0,
+          "spend": 23377,
+          "cpm": 3824,
+          "linkClicks": 14
+        }
+      ]
+    },
     "2026-12": {
       "updatedAt": "2026-12-14T14:59:53.234Z",
       "source": "Meta Ads (conector) + Kommo, corte 14 dic 2026",

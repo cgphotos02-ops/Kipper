@@ -213,10 +213,10 @@
     ],
     "fuentesError": null,
     "conversaciones": {
-      "total": 1785,
+      "total": 1787,
       "porOrigen": {
-        "instagram_business": 212,
-        "facebook": 301,
+        "instagram_business": 213,
+        "facebook": 302,
         "waba": 1055,
         "com.amocrm.amocrmwa": 217
       }
@@ -243,7 +243,7 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-24T18:14:03.511Z",
+  "generatedAt": "2026-12-24T23:52:49.050Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,

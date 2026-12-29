@@ -2,7 +2,7 @@
   "diagnostico": {
     "porEmbudo": {
       "Embudo de ventas": 293,
-      "Agente Dapta": 104
+      "Agente Dapta": 106
     },
     "etiquetas": [
       [
@@ -23,35 +23,31 @@
       ],
       [
         "dapta-encolado",
-        53
+        54
       ],
       [
         "Pauta Meta Proviser Dic 2026",
-        43
+        45
       ],
       [
         "fb980027764986950",
-        43
+        45
       ],
       [
         "dapta-llamada-inmediata",
-        37
+        38
+      ],
+      [
+        "dapta-intento-3",
+        25
       ],
       [
         "Comercio u Oficina",
         22
       ],
       [
-        "dapta-intento-3",
-        20
-      ],
-      [
         "Llamada",
         19
-      ],
-      [
-        "dapta-intento-1",
-        16
       ],
       [
         "Otro",
@@ -70,6 +66,10 @@
         12
       ],
       [
+        "dapta-intento-2",
+        12
+      ],
+      [
         "Conjunto Residencial",
         10
       ],
@@ -82,10 +82,6 @@
         6
       ],
       [
-        "dapta-intento-2",
-        6
-      ],
-      [
         "Visita Técnica",
         5
       ],
@@ -95,7 +91,11 @@
       ],
       [
         "AGENDADO VISITA TECNICA",
-        3
+        4
+      ],
+      [
+        "dapta-intento-1",
+        4
       ],
       [
         "numero-invalido",
@@ -128,8 +128,8 @@
     ],
     "campos": {
       "Empresa": 13,
-      "Servicio solicitado": 103,
-      "Cargo": 43
+      "Servicio solicitado": 105,
+      "Cargo": 45
     },
     "estados": {},
     "camposOpciones": {
@@ -150,7 +150,7 @@
         "sistema_de_cctv": 15,
         "<test lead: dummy data for ¿qué_te_inter": 1,
         "<test lead: dummy data for ¿qué_servicio": 1,
-        "vigilancia": 36,
+        "vigilancia": 38,
         "vacantes": 1,
         "control_de_acceso": 4,
         "escoltas": 2,
@@ -158,16 +158,16 @@
       },
       "Cargo": {
         "<test lead: dummy data for ¿cuál_es_tu_c": 1,
-        "busco_empleo": 42
+        "busco_empleo": 44
       }
     },
     "notas": {
       "tipos": {
         "ai_result": 1,
-        "common": 308
+        "common": 328
       },
-      "leadsConNotas": 113,
-      "leadsConTexto": 113,
+      "leadsConNotas": 115,
+      "leadsConTexto": 115,
       "error": null
     },
     "etiquetasContacto": [
@@ -189,7 +189,7 @@
       ]
     ],
     "contactosError": null,
-    "contactosLeidos": 1619,
+    "contactosLeidos": 1625,
     "fuentes": [
       [
         "fuente 75089",
@@ -201,7 +201,7 @@
       ],
       [
         "fuente 82327",
-        43
+        45
       ],
       [
         "fuente 81981",
@@ -214,9 +214,9 @@
     ],
     "fuentesError": null,
     "conversaciones": {
-      "total": 1796,
+      "total": 1800,
       "porOrigen": {
-        "facebook": 309,
+        "facebook": 313,
         "instagram_business": 215,
         "waba": 1055,
         "com.amocrm.amocrmwa": 217
@@ -237,14 +237,14 @@
         "sin conversación": 58
       },
       "82327": {
-        "sin conversación": 43
+        "sin conversación": 45
       }
     },
     "fuentesDetalle": [],
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-28T21:55:39.704Z",
+  "generatedAt": "2026-12-29T19:33:25.711Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
@@ -606,11 +606,11 @@
           ]
         },
         "2026-12": {
-          "total": 92,
+          "total": 94,
           "won": 0,
           "lost": 0,
-          "open": 92,
-          "stale": 53,
+          "open": 94,
+          "stale": 56,
           "winRate": 0,
           "lossRate": 0,
           "closedWinRate": null,
@@ -618,38 +618,30 @@
           "avgDaysToWin": null,
           "byOwner": [
             {
-              "total": 92,
+              "total": 94,
               "won": 0,
               "lost": 0,
-              "open": 92,
+              "open": 94,
               "sales": 0,
               "name": "KipperSAS"
             }
           ],
           "byOrigin": [
             {
-              "total": 33,
+              "total": 42,
               "won": 0,
               "lost": 0,
-              "open": 33,
-              "sales": 0,
-              "name": "dapta-llamada-inmediata"
-            },
-            {
-              "total": 32,
-              "won": 0,
-              "lost": 0,
-              "open": 32,
+              "open": 42,
               "sales": 0,
               "name": "dapta-encolado"
             },
             {
-              "total": 14,
+              "total": 34,
               "won": 0,
               "lost": 0,
-              "open": 14,
+              "open": 34,
               "sales": 0,
-              "name": "dapta-intento-1"
+              "name": "dapta-llamada-inmediata"
             },
             {
               "total": 5,
@@ -681,15 +673,31 @@
               "lost": 0,
               "open": 2,
               "sales": 0,
+              "name": "AGENDADO VISITA TECNICA"
+            },
+            {
+              "total": 2,
+              "won": 0,
+              "lost": 0,
+              "open": 2,
+              "sales": 0,
               "name": "dapta-intento-3"
             },
             {
-              "total": 1,
+              "total": 2,
               "won": 0,
               "lost": 0,
-              "open": 1,
+              "open": 2,
               "sales": 0,
-              "name": "AGENDADO VISITA TECNICA"
+              "name": "dapta-intento-1"
+            },
+            {
+              "total": 2,
+              "won": 0,
+              "lost": 0,
+              "open": 2,
+              "sales": 0,
+              "name": "dapta-intento-2"
             }
           ],
           "lostReasons": [],
@@ -705,7 +713,7 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 42,
+              "count": 41,
               "stale": 14
             },
             {
@@ -713,28 +721,28 @@
               "pipeline": "Agente Dapta",
               "sort": 40,
               "count": 18,
-              "stale": 15
+              "stale": 16
             },
             {
               "name": "Interesado / Calificado",
               "pipeline": "Agente Dapta",
               "sort": 50,
-              "count": 16,
+              "count": 17,
               "stale": 14
             },
             {
               "name": "No interesado",
               "pipeline": "Agente Dapta",
               "sort": 60,
-              "count": 8,
-              "stale": 3
+              "count": 10,
+              "stale": 5
             }
           ]
         }
       },
       "open": {
-        "open": 103,
-        "stale": 64,
+        "open": 105,
+        "stale": 67,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -747,7 +755,7 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 42,
+            "count": 41,
             "stale": 14
           },
           {
@@ -755,21 +763,21 @@
             "pipeline": "Agente Dapta",
             "sort": 40,
             "count": 23,
-            "stale": 20
+            "stale": 21
           },
           {
             "name": "Interesado / Calificado",
             "pipeline": "Agente Dapta",
             "sort": 50,
-            "count": 19,
+            "count": 20,
             "stale": 17
           },
           {
             "name": "No interesado",
             "pipeline": "Agente Dapta",
             "sort": 60,
-            "count": 10,
-            "stale": 5
+            "count": 12,
+            "stale": 7
           },
           {
             "name": "Transferido a Asesor",
@@ -782,8 +790,8 @@
         "byOwner": [
           {
             "name": "KipperSAS",
-            "open": 103,
-            "stale": 64
+            "open": 105,
+            "stale": 67
           }
         ]
       }
@@ -916,11 +924,11 @@
           "byStage": []
         },
         "2026-12": {
-          "total": 43,
+          "total": 45,
           "won": 0,
           "lost": 0,
-          "open": 43,
-          "stale": 27,
+          "open": 45,
+          "stale": 29,
           "winRate": 0,
           "lossRate": 0,
           "closedWinRate": null,
@@ -928,28 +936,28 @@
           "avgDaysToWin": null,
           "byOwner": [
             {
-              "total": 43,
+              "total": 45,
               "won": 0,
               "lost": 0,
-              "open": 43,
+              "open": 45,
               "sales": 0,
               "name": "KipperSAS"
             }
           ],
           "byOrigin": [
             {
-              "total": 18,
+              "total": 19,
               "won": 0,
               "lost": 0,
-              "open": 18,
+              "open": 19,
               "sales": 0,
               "name": "dapta-llamada-inmediata"
             },
             {
-              "total": 11,
+              "total": 13,
               "won": 0,
               "lost": 0,
-              "open": 11,
+              "open": 13,
               "sales": 0,
               "name": "dapta-encolado"
             },
@@ -962,10 +970,18 @@
               "name": "fb980027764986950"
             },
             {
-              "total": 5,
+              "total": 2,
               "won": 0,
               "lost": 0,
-              "open": 5,
+              "open": 2,
+              "sales": 0,
+              "name": "dapta-intento-3"
+            },
+            {
+              "total": 2,
+              "won": 0,
+              "lost": 0,
+              "open": 2,
               "sales": 0,
               "name": "dapta-intento-1"
             },
@@ -975,7 +991,7 @@
               "lost": 0,
               "open": 2,
               "sales": 0,
-              "name": "dapta-intento-3"
+              "name": "dapta-intento-2"
             },
             {
               "total": 1,
@@ -1007,7 +1023,7 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 19,
+              "count": 20,
               "stale": 8
             },
             {
@@ -1028,15 +1044,15 @@
               "name": "No interesado",
               "pipeline": "Agente Dapta",
               "sort": 60,
-              "count": 4,
-              "stale": 1
+              "count": 5,
+              "stale": 3
             }
           ]
         }
       },
       "open": {
-        "open": 43,
-        "stale": 27,
+        "open": 45,
+        "stale": 29,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -1049,7 +1065,7 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 19,
+            "count": 20,
             "stale": 8
           },
           {
@@ -1070,15 +1086,15 @@
             "name": "No interesado",
             "pipeline": "Agente Dapta",
             "sort": 60,
-            "count": 4,
-            "stale": 1
+            "count": 5,
+            "stale": 3
           }
         ],
         "byOwner": [
           {
             "name": "KipperSAS",
-            "open": 43,
-            "stale": 27
+            "open": 45,
+            "stale": 29
           }
         ]
       }
@@ -1326,7 +1342,7 @@
           "won": 0,
           "lost": 0,
           "open": 49,
-          "stale": 26,
+          "stale": 27,
           "winRate": 0,
           "lossRate": 0,
           "closedWinRate": null,
@@ -1344,10 +1360,10 @@
           ],
           "byOrigin": [
             {
-              "total": 21,
+              "total": 29,
               "won": 0,
               "lost": 0,
-              "open": 21,
+              "open": 29,
               "sales": 0,
               "name": "dapta-encolado"
             },
@@ -1358,14 +1374,6 @@
               "open": 15,
               "sales": 0,
               "name": "dapta-llamada-inmediata"
-            },
-            {
-              "total": 9,
-              "won": 0,
-              "lost": 0,
-              "open": 9,
-              "sales": 0,
-              "name": "dapta-intento-1"
             },
             {
               "total": 3,
@@ -1382,6 +1390,14 @@
               "open": 1,
               "sales": 0,
               "name": "numero-invalido"
+            },
+            {
+              "total": 1,
+              "won": 0,
+              "lost": 0,
+              "open": 1,
+              "sales": 0,
+              "name": "AGENDADO VISITA TECNICA"
             }
           ],
           "lostReasons": [],
@@ -1397,7 +1413,7 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 23,
+              "count": 21,
               "stale": 6
             },
             {
@@ -1405,20 +1421,20 @@
               "pipeline": "Agente Dapta",
               "sort": 40,
               "count": 6,
-              "stale": 4
+              "stale": 5
             },
             {
               "name": "Interesado / Calificado",
               "pipeline": "Agente Dapta",
               "sort": 50,
-              "count": 13,
+              "count": 14,
               "stale": 11
             },
             {
               "name": "No interesado",
               "pipeline": "Agente Dapta",
               "sort": 60,
-              "count": 4,
+              "count": 5,
               "stale": 2
             }
           ]
@@ -1426,7 +1442,7 @@
       },
       "open": {
         "open": 60,
-        "stale": 37,
+        "stale": 38,
         "byStage": [
           {
             "name": "Base por contactar",
@@ -1439,7 +1455,7 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 23,
+            "count": 21,
             "stale": 6
           },
           {
@@ -1447,20 +1463,20 @@
             "pipeline": "Agente Dapta",
             "sort": 40,
             "count": 11,
-            "stale": 9
+            "stale": 10
           },
           {
             "name": "Interesado / Calificado",
             "pipeline": "Agente Dapta",
             "sort": 50,
-            "count": 16,
+            "count": 17,
             "stale": 14
           },
           {
             "name": "No interesado",
             "pipeline": "Agente Dapta",
             "sort": 60,
-            "count": 6,
+            "count": 7,
             "stale": 4
           },
           {
@@ -1475,7 +1491,7 @@
           {
             "name": "KipperSAS",
             "open": 60,
-            "stale": 37
+            "stale": 38
           }
         ]
       }

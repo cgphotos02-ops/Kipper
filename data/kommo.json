@@ -110,6 +110,10 @@
         2
       ],
       [
+        "dapta-intento-6",
+        2
+      ],
+      [
         "5 minutos",
         1
       ],
@@ -127,14 +131,6 @@
       ],
       [
         "seguridad-fisica",
-        1
-      ],
-      [
-        "dapta-intento-5",
-        1
-      ],
-      [
-        "dapta-intento-6",
         1
       ]
     ],
@@ -177,7 +173,7 @@
     "notas": {
       "tipos": {
         "ai_result": 1,
-        "common": 390
+        "common": 391
       },
       "leadsConNotas": 127,
       "leadsConTexto": 127,
@@ -257,7 +253,7 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2027-01-01T01:09:42.169Z",
+  "generatedAt": "2027-01-01T19:23:03.183Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
@@ -718,14 +714,14 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 43,
+              "count": 42,
               "stale": 21
             },
             {
               "name": "Contactado sin respuesta",
               "pipeline": "Agente Dapta",
               "sort": 40,
-              "count": 24,
+              "count": 25,
               "stale": 18
             },
             {
@@ -767,14 +763,14 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 43,
+            "count": 42,
             "stale": 21
           },
           {
             "name": "Contactado sin respuesta",
             "pipeline": "Agente Dapta",
             "sort": 40,
-            "count": 29,
+            "count": 30,
             "stale": 23
           },
           {
@@ -1431,14 +1427,14 @@
               "name": "En proceso de contacto",
               "pipeline": "Agente Dapta",
               "sort": 30,
-              "count": 24,
+              "count": 23,
               "stale": 9
             },
             {
               "name": "Contactado sin respuesta",
               "pipeline": "Agente Dapta",
               "sort": 40,
-              "count": 10,
+              "count": 11,
               "stale": 6
             },
             {
@@ -1473,14 +1469,14 @@
             "name": "En proceso de contacto",
             "pipeline": "Agente Dapta",
             "sort": 30,
-            "count": 24,
+            "count": 23,
             "stale": 9
           },
           {
             "name": "Contactado sin respuesta",
             "pipeline": "Agente Dapta",
             "sort": 40,
-            "count": 15,
+            "count": 16,
             "stale": 11
           },
           {

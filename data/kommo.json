@@ -177,7 +177,7 @@
     "notas": {
       "tipos": {
         "ai_result": 1,
-        "common": 389
+        "common": 390
       },
       "leadsConNotas": 127,
       "leadsConTexto": 127,
@@ -202,7 +202,7 @@
       ]
     ],
     "contactosError": null,
-    "contactosLeidos": 1605,
+    "contactosLeidos": 1606,
     "fuentes": [
       [
         "fuente 75089",
@@ -227,9 +227,9 @@
     ],
     "fuentesError": null,
     "conversaciones": {
-      "total": 1808,
+      "total": 1809,
       "porOrigen": {
-        "facebook": 320,
+        "facebook": 321,
         "instagram_business": 216,
         "waba": 1055,
         "com.amocrm.amocrmwa": 217
@@ -257,7 +257,7 @@
     "leadsClasificadosPorTexto": 35,
     "leadsConNombreUtil": 0
   },
-  "generatedAt": "2026-12-31T19:27:03.148Z",
+  "generatedAt": "2027-01-01T01:09:42.169Z",
   "source": "kommo",
   "staleDays": 7,
   "unassigned": 252,
